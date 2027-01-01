@@ -163,7 +163,7 @@ The rest is in [the principle](PRINCIPLE.md).
 
 ## Where to find what
 
-The pages are in English and in Czech.
+The pages are in English, in Czech and in Russian.
 
 | page | what it holds |
 |---|---|

@@ -1,0 +1,74 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='715' viewBox='0 0 1000 715'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+</defs>
+<rect width='1000' height='715' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Костюм: главный блок и семь частей тела</text>
+<polyline points='500,130 500,195' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='500,550 500,485' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='370,227.5 260,227.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='630,227.5 740,227.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='370,302.5 260,302.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='630,302.5 740,302.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='370,377.5 260,377.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='630,377.5 740,377.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='740,452.5 630,452.5' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<rect x='370' y='60' width='260' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='91' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Голова</text>
+<text x='500' y='109' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>UWB, датчик света, мотор</text>
+<rect x='370' y='195' width='260' height='290' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='309' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Главный блок</text>
+<text x='500' y='327' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>между лопатками:</text>
+<text x='500' y='345' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>процессор, зарядка, питание,</text>
+<text x='500' y='363' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>предохранитель на линию,</text>
+<text x='500' y='381' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>звезда PPS</text>
+<rect x='370' y='550' width='260' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='581' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Пояс</text>
+<text x='500' y='599' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>элементы, защита, кнопка</text>
+<rect x='30' y='195' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='145' y='223.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Левая рука</text>
+<text x='145' y='241.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>радио к оружию, мотор</text>
+<rect x='740' y='195' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='223.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Правая рука</text>
+<text x='855' y='241.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>радио к оружию, мотор</text>
+<rect x='30' y='270' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='145' y='298.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Грудь</text>
+<text x='145' y='316.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>с животом</text>
+<rect x='740' y='270' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='298.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Спина</text>
+<text x='855' y='316.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>с поясницей</text>
+<rect x='30' y='345' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='145' y='373.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Левая нога</text>
+<text x='145' y='391.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>мотор</text>
+<rect x='740' y='345' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='373.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Правая нога</text>
+<text x='855' y='391.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>мотор</text>
+<rect x='740' y='420' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='448.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Магнитный разъём</text>
+<text x='855' y='466.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>зарядка и USB</text>
+<rect x='457.042' y='154.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='500' y='166.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='462.315' y='509.5' width='75.3703' height='16' fill='#ffffff'/>
+<text x='500' y='521.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>7 В, SMBus</text>
+<rect x='272.042' y='206.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='315' y='218.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='642.042' y='206.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='685' y='218.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='272.042' y='281.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='315' y='293.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='642.042' y='281.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='685' y='293.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='272.042' y='356.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='315' y='368.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='642.042' y='356.5' width='85.9156' height='16' fill='#ffffff'/>
+<text x='685' y='368.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>данные, PPS</text>
+<rect x='640.446' y='431.5' width='89.1078' height='16' fill='#ffffff'/>
+<text x='685' y='443.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>5, 9 или 12 В</text>
+<line x1='20' y1='681' x2='54' y2='681' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='685' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>питание</text>
+<line x1='135.0140625' y1='681' x2='169.0140625' y2='681' stroke='#175cd3' stroke-width='2'/>
+<text x='177.014' y='685' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>сигналы и данные</text>
+<text x='20' y='661' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>У каждой части своя плата с процессором и одна линия, все семь одинаковы. Что не нужно, то не подключают.</text>
+<text x='20' y='705' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'></text>
+</svg>

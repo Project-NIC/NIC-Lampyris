@@ -5,25 +5,26 @@ that it is seen at once in what they differ. In English beside the pages, in Cze
     python3 tools/circuits.py           write the English ones beside their pages
     python3 tools/circuits.py --check   exit 1 if one differs, or if a word does not fit
 
-tools/czech.py draws the Czech ones with the rest of its page. White is what the thing has already, yellow is what comes
-with the light, a dashed box is not decided. Needs what czech.py needs.
+tools/czech.py draws the Czech ones with the rest of its page, and the Russian. White is what the thing has already,
+yellow is what comes with the light, a dashed box is not decided. Needs what czech.py needs.
 """
 
 import os
 import sys
 
 import light
+import russky
 from light import FILL, INK, LIGHT, MARK, SENSE, SOFT, dots, plate, say  # noqa: F401,I001
 from blocks import KIND, ROOT  # isort: skip
 
 COLOUR = {k: v[0] for k, v in KIND.items()}
-ENGLISH = False
+ENGLISH = RUSSIAN = False
 A, B, C, W = 24, 260, 496, 200  # three columns and how wide they are
 RIGHT = 709  # a supply goes up along this edge
 
 
-def _(czech, english):  # the same word in both, side by side, so that neither is forgotten
-    return english if ENGLISH else czech
+def _(czech, english):  # the same word in both, side by side, so that neither is forgotten; the Russian is in russky.py
+    return russky.picture(english) if RUSSIAN else english if ENGLISH else czech
 
 
 class Sheet:
@@ -214,7 +215,7 @@ def reading():
     d = Sheet(_("Hlava, která čte", "The head that reads"), _(f"platí, když svítí oblek; {SAME[0]}", f"if the suit shines; {SAME[1]}"))
     gun(d, _("procesor zbraně s UWB: zná čas a dělá z něj takt", "the gun's processor with UWB: makes the PPS"),
         _("PPS, 16× za vteřinu; zásah pošle dál rádiem", "of its time, 16 a second; passes the hit on"))  # fmt: skip
-    d.box("hole", A, 250, W, 104, _("dírka 1,6 mm", "a hole of 1.6 mm"), _("a před ní filtr", "and before it a filter"), "940 nm, CBP940", own=True)
+    d.box("hole", A, 250, W, 104, _("dírka 1,6 mm", "a hole of 1.6 mm"), _("a před ní filtr", "and before it a filter"), _("940 nm, CBP940", "940 nm, CBP940"), own=True)
     d.box("eye", B, 250, W, 104, "VBPW34FAS", _("PIN fotodioda; baterka", "PIN photodiode, fed by"), _("přes filtr a 680 kΩ", "battery and 680 kΩ"), own=True)
     d.box("amp", C, 250, W, 104, "OPA2365", _("proud na napětí, 1 MΩ;", "current to volts, 1 MΩ;"), _("2. půlka drží 1,65 V", "2nd half holds 1.65 V"), own=True)
     d.box("adc", C, 430, W, 92, "ADS8864", _("převodník 16 bitů,", "converter of 16 bits,"), _("304 640× za vteřinu", "304 640 a second"), own=True)
@@ -226,7 +227,7 @@ def reading():
     d.down("lens", "hole", "light", _("světlo", "light"), x=124)
     d.side("hole", "eye", "light")
     d.side("eye", "amp", "data")
-    d.front.append(say(478, 290, "1,5 nF" if not ENGLISH else "1.5 nF", 11, "middle", fill=COLOUR["data"]))
+    d.front.append(say(478, 290, _("1,5 nF", "1.5 nF"), 11, "middle", fill=COLOUR["data"]))
     d.down("amp", "adc", "data")
     d.side("adc", "cpu", "data", "SPI", raise_=14)
     d.up("volts", "adc", "power")
@@ -283,6 +284,14 @@ ALL = (
 
 def files():
     return {czech: draw() for czech, _page, draw in ALL}
+
+
+def russian():
+    global RUSSIAN
+    RUSSIAN = True
+    out = {page.replace(".svg", ".ru.svg"): draw() for _czech, page, draw in ALL}
+    RUSSIAN = False
+    return out
 
 
 if __name__ == "__main__":

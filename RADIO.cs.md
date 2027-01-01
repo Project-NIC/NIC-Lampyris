@@ -234,7 +234,7 @@ chtělo 10 dB, přečte pořád každý Anchor ze 128 aspoň 3 jiné a v další
    tam 8krát. Ve zprávě je, čí je, takže nevadí, že mluví i někdo vzdálený.
 3. **Takt cyklu** drží každý Anchor podle toho s nejnižším číslem, který slyší. Tag ho drží podle
    kteréhokoli Anchoru, který slyší, a zbraň taky.
-4. **Pro polohy** musí hodiny souhlasit na zlomek nanosekundy, za kterou světlo uletí 30 cm. Počítá
+4. **Pro polohy** musí hodiny souhlasit na zlomek nanosekundy; za celou uletí světlo 30 cm. Počítá
    to server, a **jen z toho, kdy kdo zprávu slyšel, nikdy z toho, kdy ji Anchor podle sebe
    vyslal:** tak zpoždění jeho antény samo zmizí. U každého sleduje, o kolik se jeho hodiny liší a
    jak rychle se rozcházejí, protože dva krystaly se můžou lišit o 4 ppm ([každý je doladěný na

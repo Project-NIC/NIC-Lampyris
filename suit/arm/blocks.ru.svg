@@ -1,0 +1,97 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='1005' viewBox='0 0 1000 1005'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+<marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker>
+<marker id='part' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker>
+</defs>
+<rect width='1000' height='1005' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Рука: вся схема</text>
+<polyline points='445,130 445,190' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='695,130 695,190' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='910,190 910,130' fill='none' stroke='#57606a' stroke-width='2' marker-end='url(#part)'/>
+<polyline points='120,130 120,330' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='550,260 550,330' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='885,330 885,260' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='800,365 750,365' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='60,400 60,800' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='885,800 885,400' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='490,800 490,750' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='315,690 315,635' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='315,575 315,400' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='575,400 575,575' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='650,690 650,635' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='680,575 680,525' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<rect x='30' y='50' width='300' height='80' rx='8' fill='#ffffff' stroke='#1f2328' stroke-width='1.4' stroke-dasharray='8 5'/>
+<text x='180' y='77' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Её свет</text>
+<text x='180' y='95' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>видит оружие или сама</text>
+<text x='180' y='113' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>светит: два рисунка</text>
+<rect x='350' y='50' width='190' height='80' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='445' y='86' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Оружие</text>
+<text x='445' y='104' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>в этой руке</text>
+<rect x='560' y='50' width='270' height='80' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='695' y='77' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Что спрашивает, чья рука</text>
+<text x='695' y='95' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>граната, мина, заряд</text>
+<text x='695' y='113' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>или флаг</text>
+<rect x='850' y='50' width='120' height='80' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='910' y='77' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>LED</text>
+<text x='910' y='95' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>красный, мигает</text>
+<text x='910' y='113' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>с оружием</text>
+<rect x='30' y='330' width='720' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='390' y='361' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>STM32H523RET6</text>
+<text x='390' y='379' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>читает приёмники этой части или заставляет её светить</text>
+<rect x='800' y='330' width='170' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='885' y='361' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>THVD1424</text>
+<text x='885' y='379' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слышит PPS</text>
+<rect x='350' y='190' width='620' height='70' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='660' y='221' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>E73-2G4M08S1C</text>
+<text x='660' y='239' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>радио ближнего действия и процессор nRF52840: запястье</text>
+<rect x='30' y='800' width='940' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='831' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Линия к главному блоку</text>
+<text x='500' y='849' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>напряжение батареи и земля, данные туда, данные обратно, пара для PPS</text>
+<rect x='230' y='575' width='170' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='315' y='601' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS7A2033</text>
+<text x='315' y='619' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>LDO, 3,3 В</text>
+<rect x='230' y='690' width='520' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='490' y='716' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933</text>
+<text x='490' y='734' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>понижающий, 4,0 В</text>
+<rect x='550' y='575' width='200' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='650' y='601' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS7A2033</text>
+<text x='650' y='619' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>LDO, 3,3 В</text>
+<rect x='610' y='465' width='140' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='680' y='491' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Мотор</text>
+<text x='680' y='509' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>с диодом</text>
+<rect x='418.148' y='152' width='53.7031' height='16' fill='#ffffff'/>
+<text x='445' y='164' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>2,4 ГГц</text>
+<rect x='668.148' y='152' width='53.7031' height='16' fill='#ffffff'/>
+<text x='695' y='164' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>2,4 ГГц</text>
+<rect x='76.4938' y='222' width='87.0125' height='16' fill='#ffffff'/>
+<text x='120' y='234' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>27 проводов</text>
+<rect x='530.107' y='287' width='39.7859' height='16' fill='#ffffff'/>
+<text x='550' y='299' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>UART</text>
+<rect x='869.955' y='287' width='30.0891' height='16' fill='#ffffff'/>
+<text x='885' y='299' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>PPS</text>
+<rect x='36.132' y='424' width='47.7359' height='16' fill='#ffffff'/>
+<text x='60' y='436' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>TX, RX</text>
+<rect x='852.964' y='592' width='64.0719' height='16' fill='#ffffff'/>
+<text x='885' y='604' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>пара PPS</text>
+<rect x='450.979' y='767' width='78.0422' height='16' fill='#ffffff'/>
+<text x='490' y='779' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>от батареи</text>
+<rect x='295.435' y='479.5' width='39.1297' height='16' fill='#ffffff'/>
+<text x='315' y='491.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>3,3 В</text>
+<rect x='524.435' y='444.5' width='101.13' height='16' fill='#ffffff'/>
+<text x='575' y='456.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>EN: вкл., выкл.</text>
+<line x1='20' y1='971' x2='54' y2='971' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='975' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>питание</text>
+<line x1='135.0140625' y1='971' x2='169.0140625' y2='971' stroke='#175cd3' stroke-width='2'/>
+<text x='177.014' y='975' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>сигналы и данные</text>
+<line x1='313.684375' y1='971' x2='347.684375' y2='971' stroke='#067647' stroke-width='2' stroke-dasharray='2 4'/>
+<text x='355.684' y='975' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>радио</text>
+<line x1='414.0921875' y1='971' x2='448.0921875' y2='971' stroke='#57606a' stroke-width='2'/>
+<text x='456.092' y='975' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>переключатель, лампа или мотор</text>
+<rect x='20' y='929' width='34' height='18' rx='4' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='62' y='943' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>плата, одинаковая на всех семи частях</text>
+<rect x='333.50625' y='929' width='34' height='18' rx='4' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='375.506' y='943' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>только на руке</text>
+<text x='20' y='995' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Что в пунктирной рамке, ещё не решено.</text>
+</svg>

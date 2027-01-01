@@ -44,8 +44,8 @@ try {
   if (o.labels && a.length === 2 && a[0].chest) {
     const [F, B] = a;
     const vy = o.height - (o.legend ? 78 : 24);
-    E('text', { x: F.base[0], y: vy, class: 'v', 'text-anchor': 'middle' }, o.cs ? 'zepředu' : 'from the front');
-    E('text', { x: B.base[0], y: vy, class: 'v', 'text-anchor': 'middle' }, o.cs ? 'zezadu' : 'from behind');
+    E('text', { x: F.base[0], y: vy, class: 'v', 'text-anchor': 'middle' }, (o.ru ? 'спереди' : o.cs ? 'zepředu' : 'from the front'));
+    E('text', { x: B.base[0], y: vy, class: 'v', 'text-anchor': 'middle' }, (o.ru ? 'сзади' : o.cs ? 'zezadu' : 'from behind'));
     const mid = (F.base[0] + B.base[0]) / 2;
     const dot = (p) => E('circle', { cx: p[0], cy: p[1], r: 3.2, fill: '#57606a' });
     const inL = (p) => [p[0] - 10, p[1]], inR = (p) => [p[0] + 10, p[1]];
@@ -60,8 +60,8 @@ try {
       list.push(['the leg’s board', F.boardLegL, B.boardLegL, 0]);
     }
     if (o.linkLabels) {
-      list.push([o.cs ? 'deska helmy' : 'the helmet’s board', null, B.boardHelmet, 0], [o.cs ? 'deska hrudi' : 'the chest’s board', F.boardChest, null, 0], [o.cs ? 'hlavní jednotka' : 'the main unit', null, B.mainUnit, 0], [o.cs ? 'deska zad' : 'the back’s board', null, B.boardBack, 0], [o.cs ? 'články na opasku' : 'the cells at the waist', null, B.cells, 0]);
-      list.push([o.cs ? 'deska ruky' : 'the arm’s board', F.boardArmL, B.boardArmL, 0], [o.cs ? 'rádio' : 'a radio', F.radioL, B.radioL, 6], [o.cs ? 'deska nohy' : 'the leg’s board', F.boardLegL, B.boardLegL, 0]);
+      list.push([(o.ru ? 'плата шлема' : o.cs ? 'deska helmy' : 'the helmet’s board'), null, B.boardHelmet, 0], [(o.ru ? 'плата груди' : o.cs ? 'deska hrudi' : 'the chest’s board'), F.boardChest, null, 0], [(o.ru ? 'главный блок' : o.cs ? 'hlavní jednotka' : 'the main unit'), null, B.mainUnit, 0], [(o.ru ? 'плата спины' : o.cs ? 'deska zad' : 'the back’s board'), null, B.boardBack, 0], [(o.ru ? 'элементы на поясе' : o.cs ? 'články na opasku' : 'the cells at the waist'), null, B.cells, 0]);
+      list.push([(o.ru ? 'плата руки' : o.cs ? 'deska ruky' : 'the arm’s board'), F.boardArmL, B.boardArmL, 0], [(o.ru ? 'радио' : o.cs ? 'rádio' : 'a radio'), F.radioL, B.radioL, 6], [(o.ru ? 'плата ноги' : o.cs ? 'deska nohy' : 'the leg’s board'), F.boardLegL, B.boardLegL, 0]);
     }
     const both = (name, key, dy = 0) => { if (!o.wiringLabels && !o.noNames && F[key + '_right'] && B[key + '_left']) list.push([name, inL(F[key + '_right']), inR(B[key + '_left']), dy]); };
     if (!o.wiringLabels && !o.noNames && F.neck && B.neck) list.push(['neck guard', [F.neck[0] + 26, F.neck[1] + 6], [B.neck[0] - 30, B.neck[1] + 4], -8]);

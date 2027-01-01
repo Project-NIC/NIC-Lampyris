@@ -40,17 +40,19 @@ read, taken into the work, and comes out with the next step, credited in its com
   where it comes from, and what a whole unit costs in the README once it is known; a price that
   decides a choice stays in `WHY.md`. No stock: it changes faster than the pages.
 - **The languages go together:** a change to `README.md` is made in `README.cs.md` and
-  `README.ru.md` too, in the same place; every other page `X.md` has its Czech `X.cs.md` beside it,
-  with the same headings in the same order. Who does not speak Czech, says so, and it is added.
+  `README.ru.md` too, in the same place; every other page `X.md` has its Czech `X.cs.md` and its
+  Russian `X.ru.md` beside it, with the same headings in the same order. Who does not speak one of
+  them, says so, and it is added.
 - **Links hold:** relative links and `#anchors` keep working; a moved section takes its links with
   it.
 - **What is drawn or listed by a script, is changed in the script:** the pictures by
   `tools/blocks.py`, `tools/tower.py`, `tools/circuits.py`, `tools/plan.py`, `tools/light.py` and
   those in `tools/armour/`, the lists of parts by `tools/parts.py`, the registers by
   `tools/registers.py`, the questions by `tools/questions.py`, the
-  Czech pictures by `tools/czech.py`; the Czech words of the lists and where the links of the Czech
-  pages lead are in `tools/cesky.py`. Each has `--check`, which tells
-  whether the page still agrees with it; only those in `tools/armour/` have not.
+  Czech and the Russian pictures by `tools/czech.py`; the Czech words of the lists and where the
+  links of both lead are in `tools/cesky.py`, the Russian words in `tools/russky.py`. Each has
+  `--check`, which tells whether the page still agrees with it; only those in `tools/armour/` have
+  not.
 
 ## The code
 

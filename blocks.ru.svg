@@ -1,0 +1,105 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='940' viewBox='0 0 1080 940'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+<marker id='light' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#6941c6'/></marker>
+<marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker>
+</defs>
+<rect width='1080' height='940' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Lampyris: кто с кем говорит</text>
+<polyline points='475,90 605,90' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='692.5,120 692.5,180' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='87.5,240 87.5,310' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='242.5,240 242.5,310' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='650,240 650,310' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='805,240 805,310' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='980,240 980,310' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='650,370 650,440' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='535,470 575,470' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='535,560 575,560' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='650,590 650,650' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='315,340 337.5,340 337.5,680 360,680' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='805,370 805,650' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='910,340 887.5,340 887.5,680 865,680' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='87.5,370 87.5,790' fill='none' stroke='#6941c6' stroke-width='2' stroke-dasharray='7 4' marker-start='url(#light)' marker-end='url(#light)'/>
+<polyline points='242.5,370 242.5,790' fill='none' stroke='#6941c6' stroke-width='2' stroke-dasharray='7 4' marker-start='url(#light)' marker-end='url(#light)'/>
+<polyline points='980,370 980,790' fill='none' stroke='#6941c6' stroke-width='2' stroke-dasharray='7 4' marker-end='url(#light)'/>
+<rect x='300' y='60' width='175' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='387.5' y='86' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Сервер</text>
+<text x='387.5' y='104' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Raspberry Pi 5</text>
+<rect x='605' y='60' width='175' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='692.5' y='86' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Коммутатор</text>
+<text x='692.5' y='104' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>питает якоря</text>
+<rect x='30' y='180' width='1020' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='540' y='206' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Якоря, от 5 до 128 на потолке</text>
+<text x='540' y='224' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слышат метки, подтверждают, держат одни часы</text>
+<rect x='30' y='310' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='87.5' y='336' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Башня</text>
+<text x='87.5' y='354' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>метка</text>
+<rect x='170' y='310' width='145' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='242.5' y='336' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Оружие</text>
+<text x='242.5' y='354' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>метка; слушает</text>
+<rect x='575' y='310' width='150' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='650' y='336' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Голова</text>
+<text x='650' y='354' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>шлем; метка</text>
+<rect x='755' y='310' width='100' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='805' y='336' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Флаг</text>
+<text x='805' y='354' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>метка</text>
+<rect x='910' y='310' width='140' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='980' y='336' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Взрывчатка</text>
+<text x='980' y='354' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>метки; ручной пульт</text>
+<rect x='360' y='440' width='175' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='447.5' y='466' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Пояс</text>
+<text x='447.5' y='484' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>элементы, кнопка</text>
+<rect x='360' y='530' width='175' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='447.5' y='556' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Грудь, спина, ноги</text>
+<text x='447.5' y='574' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>что из них нужно</text>
+<rect x='575' y='440' width='150' height='150' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='650' y='511' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Главный блок</text>
+<text x='650' y='529' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>на спине</text>
+<rect x='360' y='650' width='505' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='612.5' y='676' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Руки</text>
+<text x='612.5' y='694' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>радио: запястье</text>
+<rect x='30' y='790' width='1020' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='540' y='816' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Костюмы остальных</text>
+<text x='540' y='834' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>их пластины: приёмники, а если светит костюм, то и светодиоды</text>
+<rect x='510.153' y='69' width='59.6938' height='16' fill='#ffffff'/>
+<text x='540' y='81' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>Ethernet</text>
+<rect x='662.653' y='142' width='59.6938' height='16' fill='#ffffff'/>
+<text x='692.5' y='154' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>Ethernet</text>
+<rect x='69.0594' y='267' width='36.8813' height='16' fill='#ffffff'/>
+<text x='87.5' y='279' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='224.059' y='267' width='36.8813' height='16' fill='#ffffff'/>
+<text x='242.5' y='279' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='631.559' y='267' width='36.8813' height='16' fill='#ffffff'/>
+<text x='650' y='279' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='786.559' y='267' width='36.8813' height='16' fill='#ffffff'/>
+<text x='805' y='279' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='961.559' y='267' width='36.8813' height='16' fill='#ffffff'/>
+<text x='980' y='279' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='623.937' y='397' width='52.1266' height='16' fill='#ffffff'/>
+<text x='650' y='409' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>кабель</text>
+<rect x='623.937' y='612' width='52.1266' height='16' fill='#ffffff'/>
+<text x='650' y='624' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>кабель</text>
+<rect x='310.648' y='406.8' width='53.7031' height='16' fill='#ffffff'/>
+<text x='337.5' y='418.8' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>2,4 ГГц</text>
+<rect x='868.84' y='494' width='37.3203' height='32' fill='#ffffff'/>
+<text x='887.5' y='506' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>чья</text>
+<text x='887.5' y='522' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>рука</text>
+<rect x='69.4781' y='614' width='36.0438' height='16' fill='#ffffff'/>
+<text x='87.5' y='626' font-size='12' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>свет</text>
+<rect x='224.478' y='614' width='36.0438' height='16' fill='#ffffff'/>
+<text x='242.5' y='626' font-size='12' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>свет</text>
+<rect x='957.191' y='614' width='45.6172' height='16' fill='#ffffff'/>
+<text x='980' y='626' font-size='12' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>взрыв</text>
+<line x1='20' y1='906' x2='54' y2='906' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='910' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>питание</text>
+<line x1='135.0140625' y1='906' x2='169.0140625' y2='906' stroke='#175cd3' stroke-width='2'/>
+<text x='177.014' y='910' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>сигналы и данные</text>
+<line x1='313.684375' y1='906' x2='347.684375' y2='906' stroke='#6941c6' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='355.684' y='910' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>свет</text>
+<line x1='403.728125' y1='906' x2='437.728125' y2='906' stroke='#067647' stroke-width='2' stroke-dasharray='2 4'/>
+<text x='445.728' y='910' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>радио</text>
+<text x='20' y='886' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Метка — всё, что имеет UWB и не якорь. Свет идёт в одну или в другую сторону, как выберут: светит оружие или костюм.</text>
+<text x='20' y='930' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'></text>
+</svg>

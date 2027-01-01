@@ -35,22 +35,21 @@ vezme se do práce a vyjde s dalším krokem, v jehož commitu je uvedené, od k
 - **Každý údaj má svůj zdroj:** list s revizí, normu, článek, měření, skript v `calc/`; a číslo je
   uvedené tak, jak ho dává zdroj.
 - **Forma:** mezera mezi tisíci a před jednotkou, v angličtině desetinná tečka (3.2 V, 12 000 mAh),
-  v češtině čárka (3,2 V);
-  řádky nejvýš 100 znaků mimo tabulky a odkazy.
+  v češtině a v ruštině čárka (3,2 V); řádky nejvýš 100 znaků mimo tabulky a odkazy.
 - **Ceny jsou hrubé,** jen pro představu, co věc stojí: cena součástky je u součástky, i s tím,
   odkud je, a kolik stojí celá jednotka, je v README, jakmile se to ví; cena, která rozhodla o
   výběru, zůstává ve `WHY.md`. Žádné stavy skladu: mění se rychleji než stránky.
 - **Jazyky jdou spolu:** změna v `README.md` se udělá i v `README.cs.md` a `README.ru.md`, na
-  stejném místě; každá další stránka `X.md` má vedle sebe českou `X.cs.md` se stejnými nadpisy ve
-  stejném pořadí. Kdo neumí česky, řekne to a čeština se doplní.
+  stejném místě; každá další stránka `X.md` má vedle sebe českou `X.cs.md` a ruskou `X.ru.md` se
+  stejnými nadpisy ve stejném pořadí. Kdo některý z nich neumí, řekne to a doplní se.
 - **Odkazy platí:** relativní odkazy a `#anchors` musí dál fungovat; přesunutý oddíl si bere svoje
   odkazy s sebou.
 - **Co kreslí nebo vypisuje skript, mění se ve skriptu:** obrázky v `tools/blocks.py`,
   `tools/tower.py`, `tools/circuits.py`, `tools/plan.py`, `tools/light.py` a ty v `tools/armour/`,
   seznamy součástek v `tools/parts.py`, registry v `tools/registers.py`, otázky v
-  `tools/questions.py`, české obrázky v `tools/czech.py`; česká slova seznamů a to, kam vedou odkazy
-  českých stránek, jsou v `tools/cesky.py`. Každý má `--check`, který řekne, jestli s ním stránka
-  ještě souhlasí; jen ty v `tools/armour/` ho nemají.
+  `tools/questions.py`, české a ruské obrázky v `tools/czech.py`; česká slova seznamů a to, kam
+  vedou odkazy obojích stránek, jsou v `tools/cesky.py`, ruská slova v `tools/russky.py`. Každý má
+  `--check`, který řekne, jestli s ním stránka ještě souhlasí; jen ty v `tools/armour/` ho nemají.
 
 ## Kód
 

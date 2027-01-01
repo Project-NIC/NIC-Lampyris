@@ -1,0 +1,63 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='600' viewBox='0 0 1000 600'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+<marker id='part' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker>
+</defs>
+<rect width='1000' height='600' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Костюм: батарея и её зарядка</text>
+<polyline points='220,100 400,100' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='600,90 780,90' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='220,120 310,120 310,240 400,240' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='600,240 780,240' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='500,290 500,390' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='220,440 400,440' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='780,410 600,410' fill='none' stroke='#57606a' stroke-width='2' marker-end='url(#part)'/>
+<polyline points='600,470 780,470' fill='none' stroke='#57606a' stroke-width='2' marker-end='url(#part)'/>
+<rect x='20' y='80' width='200' height='80' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='120' y='107' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Магнитный разъём</text>
+<text x='120' y='125' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>5, 9 или 12 В, 1 А</text>
+<text x='120' y='143' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>и USB</text>
+<rect x='400' y='60' width='200' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='86' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>NIV1161</text>
+<text x='500' y='104' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>защищает данные</text>
+<rect x='400' y='190' width='200' height='100' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='227' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>BQ25798</text>
+<text x='500' y='245' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>зарядная микросхема,</text>
+<text x='500' y='263' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>до 7,2 В</text>
+<rect x='780' y='60' width='200' height='230' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='880' y='171' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Главный блок</text>
+<text x='880' y='189' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>отдельный рисунок</text>
+<rect x='400' y='390' width='200' height='100' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='427' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>BQ40Z50-R2</text>
+<text x='500' y='445' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>защита элементов,</text>
+<text x='500' y='463' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>два AON7544</text>
+<rect x='20' y='390' width='200' height='100' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='120' y='427' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Два 26700</text>
+<text x='120' y='445' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>LiFePO4, последовательно,</text>
+<text x='120' y='463' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>на разъёме</text>
+<rect x='780' y='375' width='200' height='55' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='880' y='398.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Кнопка</text>
+<text x='880' y='416.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>секунду: вкл., выкл.</text>
+<rect x='780' y='450' width='200' height='55' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='880' y='473.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Индикатор</text>
+<text x='880' y='491.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>пять LED</text>
+<rect x='282.891' y='79' width='54.2188' height='16' fill='#ffffff'/>
+<text x='310' y='91' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>D+, D−</text>
+<rect x='673.684' y='69' width='32.6328' height='16' fill='#ffffff'/>
+<text x='690' y='81' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>USB</text>
+<rect x='279.493' y='172' width='61.0141' height='16' fill='#ffffff'/>
+<text x='310' y='184' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>питание</text>
+<rect x='640.187' y='219' width='99.6266' height='16' fill='#ffffff'/>
+<text x='690' y='231' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>от 5,6 до 7,5 В</text>
+<rect x='440.091' y='332' width='119.819' height='16' fill='#ffffff'/>
+<text x='500' y='344' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>заряд или работа</text>
+<line x1='20' y1='566' x2='54' y2='566' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='570' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>питание</text>
+<line x1='135.0140625' y1='566' x2='169.0140625' y2='566' stroke='#175cd3' stroke-width='2'/>
+<text x='177.014' y='570' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>сигналы и данные</text>
+<line x1='313.684375' y1='566' x2='347.684375' y2='566' stroke='#57606a' stroke-width='2'/>
+<text x='355.684' y='570' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>переключатель, лампа или мотор</text>
+<text x='20' y='546' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>На поясе: элементы, их защита, кнопка, индикатор заряда. Остальное на плате главного блока.</text>
+<text x='20' y='590' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'></text>
+</svg>

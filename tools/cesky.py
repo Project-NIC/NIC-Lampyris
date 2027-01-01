@@ -1,8 +1,9 @@
-"""The Czech pages: what stands in a table that a script writes, and where a link leads.
+"""The Czech and the Russian pages: what stands in a table that a script writes, and where a link leads.
 
-Every page X.md has X.cs.md beside it, with the same headings in the same order, and a picture Y.svg or Y.png may have
-Y.cs.svg. parts.py and registers.py take their cells through the dictionary here and write both pages; a cell that is
-missing stops them. Called by itself it turns the links of all the Czech pages to the Czech ones.
+Every page X.md has X.cs.md and X.ru.md beside it, with the same headings in the same order, and a picture Y.svg or
+Y.png may have Y.cs.svg and Y.ru.svg. parts.py and registers.py take their cells through the dictionary here and the one
+in russky.py and write all three pages; a cell that is missing stops them. Called by itself it turns the links of the
+Czech pages to the Czech ones and of the Russian to the Russian.
 
     python3 tools/cesky.py           turn the links
     python3 tools/cesky.py --check   exit 1 if a link is left, a page has other headings, or there is none
@@ -14,8 +15,10 @@ import re
 import sys
 import textwrap
 
+import russky
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ALONE = ("STATUS.md", "questions/", "tools/", ".github/")  # no Czech page of these
+ALONE = ("STATUS.md", "questions/", "tools/", ".github/")  # these stand alone
 PARTS = {  # a link's target is left out, ()
     "part": "díl", "pieces": "kusů", "what for": "na co", "JLCPCB": "JLCPCB", "LED": "LED", "what it says": "co říká",
     "switch": "spínač", "any": "libovolný", "not chosen": "nevybráno", "not found there": "nemají", "0 or 1": "0 nebo 1", "1 of each": "od každého 1",
@@ -144,11 +147,15 @@ REGISTERS = {
     "whose": "čí je", "whose flag it is, the number of the team": "čí je vlajka, číslo týmu",
 }  # fmt: skip
 LINK = re.compile(r"\]\(([^)\s]*)\)")
+TONGUES = {  # the cells, what is not here, the registers, "Not here"
+    "cs": (PARTS, WITHOUT, REGISTERS, "Tady není"),
+    "ru": (russky.PARTS, russky.WITHOUT, russky.REGISTERS, "Здесь нет"),
+}
 missing = []
 
 
 def word(s, book=PARTS):
-    """A cell in Czech: the targets of its links stay as they are."""
+    """A cell in the other tongue: the targets of its links stay as they are."""
     key, targets = LINK.sub("]()", s), iter(LINK.findall(s))
     if key not in book:
         if re.search(r"[a-z]{3}", key) and not re.match(r"^[A-Z][\w ,/µΩ×.:-]*$", key):
@@ -157,18 +164,19 @@ def word(s, book=PARTS):
     return re.sub(r"\]\(\)", lambda _: f"]({next(targets)})", book[key])
 
 
-def table(body):
-    """A list of parts or of blinks that parts.py has written, in Czech."""
+def table(body, tongue):
+    """A list of parts or of blinks that parts.py has written, in the other tongue."""
+    book, without, _registers, not_here = TONGUES[tongue]
     rows, _, rest = body.partition("\n\n**Not here:** ")
     out = []
     for line in rows.split("\n"):
         cells = line.strip().strip("|").split(" | ") if line.startswith("|") else None
-        out.append(line if not cells or set(line) <= set("|-") else "| " + " | ".join(word(c.strip()) for c in cells) + " |")
+        out.append(line if not cells or set(line) <= set("|-") else "| " + " | ".join(word(c.strip(), book) for c in cells) + " |")
     if rest:
         what = " ".join(rest.split()).rstrip(".")
-        if what not in WITHOUT:
+        if what not in without:
             missing.append(what)
-        out += ["", *textwrap.wrap(f"**Tady není:** {WITHOUT.get(what, what)}.", 100)]
+        out += ["", *textwrap.wrap(f"**{not_here}:** {without.get(what, what)}.", 100)]
     return "\n".join(out)
 
 
@@ -178,30 +186,30 @@ def slugs(path):
     return [re.sub(r"[^\w\- ]", "", h).strip().lower().replace(" ", "-") for h in plain]
 
 
-def czech(path):
+def other(path, tongue):
     a, b = os.path.splitext(path)
-    return f"{a}.cs{b}"
+    return f"{a}.{tongue}{b}"
 
 
-def local(text, page):
-    """The links of a Czech page, turned to the Czech pages and pictures; `page`: its English one, from the root."""
+def local(text, page, tongue):
+    """The links of a page, turned to the pages and pictures of its tongue; `page`: its English one, from the root."""
     here = os.path.dirname(page)
 
     def turn(target):
-        if re.match(r"[a-z]+:", target) or ".cs." in target:
+        if re.match(r"[a-z]+:", target) or f".{tongue}." in target:
             return target
         path, _, mark = target.partition("#")
         full = os.path.normpath(os.path.join(here, path)) if path else page
-        if not re.search(r"\.(md|svg|png)$", full) or not os.path.exists(os.path.join(ROOT, czech(full))):
+        if not re.search(r"\.(md|svg|png)$", full) or not os.path.exists(os.path.join(ROOT, other(full, tongue))):
             return target
         if mark:
-            old, new = slugs(full), slugs(czech(full))
-            if mark in old:  # one that is not there any more is a Czech one already
+            old, new = slugs(full), slugs(other(full, tongue))
+            if mark in old:  # one that is not there any more is turned already
                 mark = new[old.index(mark)]
-        return (czech(path) if path else "") + (f"#{mark}" if mark else "")
+        return (other(path, tongue) if path else "") + (f"#{mark}" if mark else "")
 
     turned = LINK.sub(lambda m: f"]({turn(m[1])})", text)
-    return turned.replace(f"[English]({os.path.basename(czech(page))})", f"[English]({os.path.basename(page)})")
+    return turned.replace(f"[English]({os.path.basename(other(page, tongue))})", f"[English]({os.path.basename(page)})")
 
 
 def pages():
@@ -213,21 +221,22 @@ def pages():
 
 if __name__ == "__main__":
     bad = False
-    for page in pages():
-        if not os.path.exists(os.path.join(ROOT, czech(page))):
-            print(f"{czech(page)} is missing")
+    for page, tongue in ((p, t) for p in pages() for t in TONGUES):
+        its = other(page, tongue)
+        if not os.path.exists(os.path.join(ROOT, its)):
+            print(f"{its} is missing")
             bad = True
             continue
-        if page != "README.md" and len(slugs(page)) != len(slugs(czech(page))):
-            print(f"{czech(page)}: {len(slugs(czech(page)))} headings, {page} has {len(slugs(page))}")
+        if page != "README.md" and len(slugs(page)) != len(slugs(its)):
+            print(f"{its}: {len(slugs(its))} headings, {page} has {len(slugs(page))}")
             bad = True
             continue
-        path = os.path.join(ROOT, czech(page))
+        path = os.path.join(ROOT, its)
         old = open(path, encoding="utf-8").read()
-        new = local(old, page)
+        new = local(old, page, tongue)
         if new != old:
             if "--check" in sys.argv:
-                print(f"{czech(page)}: a link leads to an English page")
+                print(f"{its}: a link leads to an English page")
                 bad = True
             else:
                 open(path, "w", encoding="utf-8").write(new)

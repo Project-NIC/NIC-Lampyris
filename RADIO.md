@@ -240,10 +240,10 @@ messages of 100 are confirmed in the next cycle.
    somebody far off speaks too.
 3. **The beat of the cycle** every anchor keeps by the one with the lowest number that it hears. A
    tag keeps it by any anchor that it hears, a gun too.
-4. **For the positions** the clocks have to agree to a fraction of a nanosecond, in which light
-   flies 30 cm. The server counts that, and **only from when a message was heard, never from when an
-   anchor says that it spoke:** so the delay of every anchor's antenna falls out by itself. It
-   follows for each of them how far its clock is off and how fast it strays, for two crystals may
+4. **For the positions** the clocks have to agree to a fraction of a nanosecond; in a whole one
+   light flies 30 cm. The server counts that, and **only from when a message was heard, never from
+   when an anchor says that it spoke:** so the delay of every anchor's antenna falls out by itself.
+   It follows for each of them how far its clock is off and how fast it strays, for two crystals may
    differ by 4 ppm ([each is tuned to 2](sheets/README.md)), and that alone is 75 m in one cycle.
 
 What a tag says cannot set the clocks: nobody knows beforehand where it is. No cable for the time is

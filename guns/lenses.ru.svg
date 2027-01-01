@@ -1,0 +1,69 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='932' viewBox='0 0 720 932'>
+<defs><marker id='c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5' markerHeight='5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker><marker id='r' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5' markerHeight='5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker></defs>
+<rect width='720' height='932' fill='#ffffff'/>
+<text x='24' y='40' font-size='27' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Двойная линза в оружии</text>
+<text x='24' y='70' font-size='18' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>две целые линзы друг за другом в одной трубке, сбоку, в масштабе</text>
+<text x='24' y='108' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Оружие, которое светит</text>
+<rect x='48' y='126' width='347' height='128' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<path d='M381.4 173.0 L706 82 L706 298 L381.4 207.0 Z' fill='#6941c6' opacity='0.12'/>
+<path d='M74 190 L381.4 153.17000000000002 L706 145.17000000000002 L706 131.6 L381.4 143.6 Z' fill='#6941c6' opacity='0.4'/>
+<polyline points='74,190 268.3,171.15 381.4,181.3' fill='none' stroke='#6941c6' stroke-width='1.6' stroke-dasharray='6 5'/>
+<path d='M74 190 L381.4 226.82999999999998 L706 234.82999999999998 L706 248.4 L381.4 236.4 Z' fill='#6941c6' opacity='0.4'/>
+<polyline points='74,190 268.3,208.85 381.4,198.7' fill='none' stroke='#6941c6' stroke-width='1.6' stroke-dasharray='6 5'/>
+<path d='M268.29999999999995 166.075 Q284.29999999999995 190 268.29999999999995 213.925 Q252.29999999999995 190 268.29999999999995 166.075 Z' fill='#cfe3ff' stroke='#1f2328' stroke-width='2'/>
+<path d='M381.4 139.975 Q405.4 190 381.4 240.025 Q357.4 190 381.4 139.975 Z' fill='#cfe3ff' stroke='#1f2328' stroke-width='2'/>
+<ellipse cx='74.0' cy='190.0' rx='8.0' ry='8.0' fill='#6941c6'/>
+<text x='470' y='120' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слабый конус вокруг</text>
+<text x='470' y='196' font-size='19' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>яркое пятно</text>
+<polyline points='74,280 268.3,280' fill='none' stroke='#1f2328' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<polyline points='74,273 74,287' fill='none' stroke='#1f2328' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<polyline points='268.3,273 268.3,287' fill='none' stroke='#1f2328' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='171.15' y='304' font-size='18' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>67 мм</text>
+<polyline points='268.3,280 381.4,280' fill='none' stroke='#1f2328' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<polyline points='268.3,273 268.3,287' fill='none' stroke='#1f2328' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<polyline points='381.4,273 381.4,287' fill='none' stroke='#1f2328' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='324.85' y='304' font-size='18' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>39 мм</text>
+<text x='24' y='346' font-size='18' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>LED</text>
+<text x='126' y='346' font-size='18' text-anchor='start' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>SFH 4725AS A01</text>
+<text x='126' y='369' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>инфракрасный, 940 нм</text>
+<text x='24' y='398' font-size='18' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Малая</text>
+<text x='126' y='398' font-size='18' text-anchor='start' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>диаметр 16,5 мм, фокус 65 мм</text>
+<text x='126' y='421' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>расширяет середину света в конус</text>
+<text x='24' y='450' font-size='18' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Большая</text>
+<text x='126' y='450' font-size='18' text-anchor='start' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>диаметр 34,5 мм, фокус 106 мм</text>
+<text x='126' y='473' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>собирает край света в пятно</text>
+<ellipse cx='600.0' cy='390.0' rx='72.5' ry='72.5' fill='#b9a7e6' stroke='#1f2328' stroke-width='2'/>
+<ellipse cx='600.0' cy='390.0' rx='34.6' ry='34.6' fill='#e7dff5' stroke='#1f2328' stroke-width='2'/>
+<text x='600' y='395' font-size='16' text-anchor='middle' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>конус</text>
+<text x='600' y='343' font-size='16' text-anchor='middle' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>пятно</text>
+<text x='600' y='488' font-size='17' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>спереди</text>
+<rect x='24' y='528' width='672' height='118' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='300' y='558' font-size='18' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>на 1 м</text>
+<text x='300' y='592' font-size='18' text-anchor='middle' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>5 см</text>
+<text x='300' y='626' font-size='18' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>14 см</text>
+<text x='410' y='558' font-size='18' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>на 5 м</text>
+<text x='410' y='592' font-size='18' text-anchor='middle' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>13 см</text>
+<text x='410' y='626' font-size='18' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>63 см</text>
+<text x='520' y='558' font-size='18' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>на 10 м</text>
+<text x='520' y='592' font-size='18' text-anchor='middle' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>22 см</text>
+<text x='520' y='626' font-size='18' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слабо</text>
+<text x='630' y='558' font-size='18' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>на 20 м</text>
+<text x='630' y='592' font-size='18' text-anchor='middle' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>41 см</text>
+<text x='630' y='626' font-size='18' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слабо</text>
+<text x='40' y='592' font-size='18' text-anchor='start' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>яркое пятно</text>
+<text x='40' y='626' font-size='18' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слабый конус</text>
+<text x='24' y='692' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Оружие, которое читает: та же трубка, но фотодиод</text>
+<rect x='48' y='742' width='347' height='128' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<path d='M381.4 789.0 L706 698 L706 914 L381.4 823.0 Z' fill='#175cd3' opacity='0.12'/>
+<path d='M74 806 L381.4 769.17 L706 761.17 L706 747.6 L381.4 759.6 Z' fill='#175cd3' opacity='0.4'/>
+<polyline points='74,806 268.3,787.15 381.4,797.3' fill='none' stroke='#175cd3' stroke-width='1.6' stroke-dasharray='6 5'/>
+<path d='M74 806 L381.4 842.83 L706 850.83 L706 864.4 L381.4 852.4 Z' fill='#175cd3' opacity='0.4'/>
+<polyline points='74,806 268.3,824.85 381.4,814.7' fill='none' stroke='#175cd3' stroke-width='1.6' stroke-dasharray='6 5'/>
+<path d='M268.29999999999995 782.075 Q284.29999999999995 806 268.29999999999995 829.925 Q252.29999999999995 806 268.29999999999995 782.075 Z' fill='#cfe3ff' stroke='#1f2328' stroke-width='2'/>
+<path d='M381.4 755.975 Q405.4 806 381.4 856.025 Q357.4 806 381.4 755.975 Z' fill='#cfe3ff' stroke='#1f2328' stroke-width='2'/>
+<rect x='65' y='792' width='13' height='28' rx='3' fill='#ffffff' stroke='#1f2328' stroke-width='2'/>
+<text x='470' y='736' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>слабо видит и вокруг</text>
+<text x='470' y='812' font-size='19' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>пятно видит лучше</text>
+<text x='24' y='906' font-size='18' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>PIN-диод</text>
+<text x='170' y='906' font-size='18' text-anchor='start' font-weight='normal' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>VBPW34FAS за отверстием 1,6 мм, фильтр внутри</text>
+</svg>

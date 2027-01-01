@@ -1,13 +1,19 @@
 """The words of the pictures of the armour in English. The scripts hold them in Czech; here every one has its English, and
-a word that is missing stops the script, so nothing Czech slips through. With --cs on the command line they stay Czech.
+a word that is missing stops the script, so nothing Czech slips through. With --cs on the command line they stay Czech, with --ru they are
+Russian, from words_ru.py.
 """
 
 import re
 import sys
 
+import words_ru
+
 CZECH = "--cs" in sys.argv
 if CZECH:
     sys.argv.remove("--cs")
+RUSSIAN = "--ru" in sys.argv
+if RUSSIAN:
+    sys.argv.remove("--ru")
 EN = {
     # electronics.py, the links
     "Sedm linek, na každé části těla jeden procesor": "Seven links, one processor on every part of the body",
@@ -152,9 +158,25 @@ RULES = [  # what has a number in it
 ]  # fmt: skip
 
 
+def russian(s):
+    if s in words_ru.RU:
+        return words_ru.RU[s]
+    part = re.fullmatch(rf"(.+): {SENSORS}", s)
+    if part and part[1] in words_ru.RU:
+        return f"{words_ru.RU[part[1]]}: {part[2]}"  # the word for the sensors would touch the next
+    for rule, to in words_ru.RULES:
+        if re.match(rule, s):
+            return words_ru.many(re.sub(rule, to, s))
+    if re.fullmatch(r"[A-Z0-9:, ]+", s):
+        return s
+    sys.exit(f"words_ru.py has no Russian for: {s}")
+
+
 def say(s):
     if CZECH or not re.search(r"[^\W\d_]{2}", s):
         return s
+    if RUSSIAN:
+        return russian(s)
     if s in EN:
         return EN[s]
     part = re.fullmatch(rf"(.+): {SENSORS}", s)

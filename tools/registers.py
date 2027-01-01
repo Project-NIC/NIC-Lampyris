@@ -1,5 +1,5 @@
 """The registers of the whole game, one table for every thing, written into REGISTERS.md and, in Czech,
-REGISTERS.cs.md; the Czech cells are in cesky.py.
+REGISTERS.cs.md; and REGISTERS.ru.md; the Czech cells are in cesky.py, the Russian in russky.py.
 
 What can be read and set is here and nowhere else. One number means one thing everywhere; a thing
 that has not the function leaves the place empty.
@@ -525,17 +525,41 @@ tak přečte všechny.
 - **Co je jen v plánu,** má svoje číslo už teď, ale ještě nemá velikost.
 """
 
+RUSSIAN = """<!-- его пишет tools/registers.py -->
+
+**Регистр — это пронумерованная ячейка в вещи, и в ней одно значение.** Его читают и записывают [двумя
+способами](RADIO.md#two-ways-to-set-a-thing): издалека по UWB с [ключом](RADIO.md#the-lock) или по кабелю
+через USB, всегда [одним и тем же сообщением](RADIO.md#one-message-for-everything). Всё, что можно
+настроить, стоит здесь и больше нигде; новая функция — это новая строка.
+
+**Каждое правило игры — это регистр,** а вид игры — набор их значений, который хранит
+[сервер](arena/server/README.md) и записывает сразу во все вещи.
+
+**Одна таблица на все вещи, с пустыми местами.** Номер везде значит одно и то же. Чего у вещи нет, то
+остаётся в ней пустым, и на вопрос о нём она отвечает, что данных нет. Поэтому программа, которая
+читает одну вещь, читает и все остальные.
+
+- **R** можно только читать, **W** только записывать, **RW** и то и другое; ● у вещи это есть.
+- **Первый байт номера — группа, второй — строка.** В каждой группе есть место на 255 строк, поэтому
+  то, что появится позже, встанет рядом со своими.
+- Значение из нескольких байтов идёт начиная с младшего.
+- **У того, что только запланировано,** номер уже есть, а размера ещё нет.
+"""
+TITLES = {
+    "": ("The registers", "What can be read from every thing and what can be set in it.", WHOLE),
+    "cs": ("Registry", "Co se dá z každé věci přečíst a co se v ní dá nastavit.", CZECH),
+    "ru": ("Регистры", "Что можно прочитать из каждой вещи и что в ней можно настроить.", RUSSIAN),
+}
+
 
 def links(s):
     return s.replace("](/", "](")
 
 
-def game(czech=False):
-    w = (lambda c: cesky.word(c, cesky.REGISTERS)) if czech else str
-    title, under = "The registers", "What can be read from every thing and what can be set in it."
-    if czech:
-        title, under = "Registry", "Co se dá z každé věci přečíst a co se v ní dá nastavit."
-    out = [HEAD.format(title=title, under=under, up="Lampyris"), CZECH if czech else WHOLE]
+def game(tongue=""):
+    w = (lambda c: cesky.word(c, cesky.TONGUES[tongue][2])) if tongue else str
+    title, under, whole = TITLES[tongue]
+    out = [HEAD.format(title=title, under=under, up="Lampyris"), whole]
     for group, title, lines in GROUPS:
         out += [f"## {w(title)}", ""]
         out.append(f"| {w('number')} | {w('name')} | {w('bytes')} | | " + " | ".join(map(w, THINGS)) + f" | {w('what it says')} | {w('as delivered')} |")
@@ -553,14 +577,15 @@ if __name__ == "__main__":
         if len({l[0] for l in lines}) != len(lines):
             sys.exit(f"{title}: a number twice")
     page = game()
-    if "--check" not in sys.argv:  # the Czech links are looked up in it
+    if "--check" not in sys.argv:  # the links of the others are looked up in it
         open(PAGE, "w", encoding="utf-8").write(page)
-    for path, text in (PAGE, page), (cesky.czech(PAGE), cesky.local(game(True), "REGISTERS.md")):
+    others = [(cesky.other(PAGE, t), cesky.local(game(t), "REGISTERS.md", t)) for t in cesky.TONGUES]
+    for path, text in (PAGE, page), *others:
         if "--check" not in sys.argv:
             open(path, "w", encoding="utf-8").write(text)
         elif not os.path.exists(path) or open(path, encoding="utf-8").read() != text:
             print(f"{os.path.basename(path)} differs from tools/registers.py")
             bad = True
     if cesky.missing:
-        sys.exit("cesky.py has no Czech for:\n" + "\n".join(dict.fromkeys(cesky.missing)))
+        sys.exit("cesky.py or russky.py has no word for:\n" + "\n".join(dict.fromkeys(cesky.missing)))
     sys.exit(1 if bad else 0)

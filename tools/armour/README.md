@@ -3,8 +3,9 @@
 Draws the suit's armour on a human figure, places the sensors on it and counts how much of the
 figure the pieces cover. The pictures are for looking at a layout; nothing here decides the shape
 of a piece. The labels are in English; the scripts hold them in Czech and take them through
-[`words.py`](words.py), with `--cs` they stay so. `pictures.sh <folder> cs` does the same for the
-pieces, the cables and the sensors.
+[`words.py`](words.py), with `--cs` they stay so, with `--ru` they are Russian, from
+[`words_ru.py`](words_ru.py). `pictures.sh <folder> cs`, or `ru`, does the same for the pieces, the
+cables and the sensors.
 
 ```sh
 npm install                       # three.js, once

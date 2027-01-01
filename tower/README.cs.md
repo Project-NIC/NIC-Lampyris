@@ -380,7 +380,7 @@ Rev 7, obrázek 5 a tabulky 9 až 14, LQFP100). Co mají oba, je na stejných v�
 | 72, 76, 89 | PA13, PA14, PB3 | SWD: data a hodiny, a SWO |
 
 - **Z každé pojistky jdou k procesoru vedle ní tři dráty.** EN rovnou a se 100 kΩ na zem, takže je
-  pojistka vypnutá, dokud neběží program. FLT, otevřený kolektor, s 10 kΩ na 3,3 V. Proud přes 10 kΩ
+  pojistka vypnutá, dokud neběží program. FLT, výstup open drain, s 10 kΩ na 3,3 V. Proud přes 10 kΩ
   hned u pojistky, protože její vývod ILM snese nejvýš 50 pF
   ([list](https://www.ti.com/lit/ds/symlink/tps25946.pdf), 8.3.4); ampér je u hlavy 0,1 V a u serva
   0,27 V (spočítáno).

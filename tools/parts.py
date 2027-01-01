@@ -2,7 +2,7 @@
 
 What a thing has and how many pieces is here and nowhere else; JLCPCB's numbers are read from
 PARTS.md. The guns' and the explosives' pages get one table of what differs inside each kind. A blink
-means the same everywhere, so the codes are here too. The Czech pages get the same by cesky.py.
+means the same everywhere, so the codes are here too. The Czech and the Russian pages get the same by cesky.py.
 
     python3 tools/parts.py           write the lists into the pages
     python3 tools/parts.py --check   exit 1 if a page differs
@@ -594,9 +594,13 @@ if __name__ == "__main__":
     bad = False
     todo = [(page, body, LIST) for page, body in pages()]
     todo += [(page, body, CODES) for page, body in blinks()]
-    todo += [(cesky.czech(page), cesky.local(cesky.table(body), page), marks) for page, body, marks in todo]
+    todo += [
+        (cesky.other(page, tongue), cesky.local(cesky.table(body, tongue), page, tongue), marks)
+        for tongue in cesky.TONGUES
+        for page, body, marks in todo
+    ]
     if cesky.missing:
-        sys.exit("cesky.py has no Czech for:\n" + "\n".join(dict.fromkeys(cesky.missing)))
+        sys.exit("cesky.py or russky.py has no word for:\n" + "\n".join(dict.fromkeys(cesky.missing)))
     for page, body, (BEGIN, END) in todo:
         path = os.path.join(ROOT, page)
         old = open(path, encoding="utf-8").read()

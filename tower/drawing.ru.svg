@@ -1,0 +1,121 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='1220' viewBox='0 0 720 1220'>
+<rect width='720' height='1220' fill='#ffffff'/>
+<text x='24' y='42' font-size='28' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Башня</text>
+<text x='24' y='72' font-size='18' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>не в масштабе; пунктиром — то, что внутри</text>
+<text x='180' y='116' font-size='21' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>спереди</text>
+<line x1='162' y1='672' x2='75' y2='790' stroke='#1f2328' stroke-width='7' stroke-linecap='round'/>
+<line x1='180' y1='672' x2='180' y2='790' stroke='#1f2328' stroke-width='7' stroke-linecap='round'/>
+<line x1='198' y1='672' x2='285' y2='790' stroke='#1f2328' stroke-width='7' stroke-linecap='round'/>
+<rect x='92' y='540' width='176' height='134' rx='14' fill='#f6f8fa' stroke='#1f2328' stroke-width='2.2'/>
+<path d='M58 572 Q80 530 86 458 L86 284 Q86 172 180 172 Q274 172 274 284 L274 462 Q278 530 302 572 Q180 590 58 572 Z' fill='#e6eaee' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M86 462 Q180 478 274 462' fill='none' stroke='#57606a' stroke-width='1.4' stroke-linejoin='round'/>
+<path d='M163 173 A17 15 0 0 1 197 173 Q180 169 163 173 Z' fill='#ffffff' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M82 494 H116 V546 H82 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M119 494 H178.5 V546 H119 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M181.5 494 H241 V546 H181.5 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M244 494 H278 V546 H244 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<rect x='154' y='592' width='52' height='60' rx='5' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2'/>
+<rect x='87' y='598' width='10' height='46' rx='3' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2'/>
+<rect x='263' y='598' width='10' height='46' rx='3' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2'/>
+<rect x='143' y='214' width='74' height='166' rx='37' fill='#59636d' stroke='#1f2328' stroke-width='2.2'/>
+<line x1='92' y1='296' x2='268' y2='296' stroke='#57606a' stroke-width='1.6' stroke-dasharray='9 5 2 5'/>
+<rect x='94' y='268' width='40' height='56' rx='5' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<path d='M134 388 H226 V250 H264 V460 H134 Z' fill='#ffffff' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<circle cx='180' cy='296' r='32' fill='#c3cad1' stroke='#1f2328' stroke-width='2.2'/>
+<circle cx='180' cy='296' r='23' fill='#9db8dc' stroke='#1f2328' stroke-width='2.2'/>
+<rect x='142' y='395' width='76' height='57' rx='6' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<rect x='270' y='392' width='9' height='26' rx='3' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2'/>
+<circle cx='180' cy='296' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='180' y='302.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
+<circle cx='114' cy='346' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='114' y='352.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
+<circle cx='245' cy='388' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='245' y='394.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>3</text>
+<circle cx='180' cy='425' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='180' y='431.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
+<circle cx='298' cy='405' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='298' y='411.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<circle cx='96' cy='184' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='96' y='190.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
+<circle cx='44' cy='566' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='44' y='572.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>7</text>
+<circle cx='66' cy='640' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='66' y='646.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>8</text>
+<circle cx='180' cy='520' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='180' y='526.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>9</text>
+<text x='515' y='116' font-size='21' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>сбоку</text>
+<line x1='497' y1='672' x2='410' y2='790' stroke='#1f2328' stroke-width='7' stroke-linecap='round'/>
+<line x1='515' y1='672' x2='515' y2='790' stroke='#1f2328' stroke-width='7' stroke-linecap='round'/>
+<line x1='533' y1='672' x2='620' y2='790' stroke='#1f2328' stroke-width='7' stroke-linecap='round'/>
+<rect x='427' y='540' width='176' height='134' rx='14' fill='#f6f8fa' stroke='#1f2328' stroke-width='2.2'/>
+<path d='M379 572 Q415 530 421 458 L421 284 Q421 172 515 172 Q609 172 609 284 L609 462 Q613 530 627 572 Q515 590 379 572 Z' fill='#e6eaee' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M421 462 Q515 478 609 462' fill='none' stroke='#57606a' stroke-width='1.4' stroke-linejoin='round'/>
+<path d='M498 173 A17 15 0 0 1 532 173 Q515 169 498 173 Z' fill='#ffffff' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M415 494 H451 V546 H415 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M454 494 H513.5 V546 H454 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M516.5 494 H576 V546 H516.5 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<path d='M579 494 H611 V546 H579 Z' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+<rect x='598' y='598' width='10' height='46' rx='3' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2'/>
+<rect x='455' y='598' width='58' height='54' rx='5' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<g transform='rotate(-9 515 296)'>
+<rect x='435' y='268' width='164' height='56' rx='10' fill='none' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<path d='M599 274 Q609 296 599 318' fill='#9db8dc' stroke='#1f2328' stroke-width='2.2' stroke-linejoin='round'/>
+</g>
+<circle cx='515' cy='296' r='7' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<rect x='593' y='396' width='9' height='58' rx='3' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<rect x='581' y='390' width='6' height='70' rx='2' fill='#ffffff' stroke='#1f2328' stroke-width='2.2' stroke-dasharray='7 5'/>
+<rect x='502' y='392' width='26' height='26' rx='5' fill='#fff4d6' stroke='#1f2328' stroke-width='2.2'/>
+<line x1='515' y1='142' x2='515' y2='700' stroke='#57606a' stroke-width='1.6' stroke-dasharray='9 5 2 5'/>
+<path d='M469 142 A46 13 0 1 0 561 142' fill='none' stroke='#57606a' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='631' cy='268' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='631' y='274.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
+<circle cx='629' cy='425' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='629' y='431.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
+<circle cx='515' cy='440' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='515' y='446.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<circle cx='599' cy='184' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='599' y='190.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
+<circle cx='649' cy='566' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='649' y='572.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>7</text>
+<circle cx='629' cy='640' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='629' y='646.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>8</text>
+<circle cx='483' cy='520' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='483' y='526.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>9</text>
+<line x1='24' y1='796' x2='696' y2='796' stroke='#57606a' stroke-width='1.6'/>
+<circle cx='40' cy='835' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='841.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
+<text x='66' y='842' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Ствол</text>
+<text x='272' y='842' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>посередине, наклоняется в прорези</text>
+<circle cx='40' cy='877' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='883.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
+<text x='66' y='884' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Серво наклона</text>
+<text x='272' y='884' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>внутри, с одной стороны</text>
+<circle cx='40' cy='919' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='925.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>3</text>
+<text x='66' y='926' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Плата и UWB</text>
+<text x='272' y='926' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>за радаром, наверху у ствола</text>
+<circle cx='40' cy='961' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='967.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
+<text x='66' y='968' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Радар</text>
+<text x='272' y='968' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>спереди, смотрит сквозь кожух</text>
+<circle cx='40' cy='1003' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='1009.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<text x='66' y='1010' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Лидар</text>
+<text x='272' y='1010' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>в окошке сбоку</text>
+<circle cx='40' cy='1045' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='1051.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
+<text x='66' y='1052' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Кожух</text>
+<text x='272' y='1052' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>гладкий; наверху маяк</text>
+<circle cx='40' cy='1087' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='1093.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>7</text>
+<text x='66' y='1094' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Юбка</text>
+<text x='272' y='1094' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>над щелью, ничего не наматывает</text>
+<circle cx='40' cy='1129' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='1135.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>8</text>
+<text x='66' y='1136' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Основание</text>
+<text x='272' y='1136' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>стоит: 3 радара, элементы, сервопривод</text>
+<circle cx='40' cy='1171' r='15' fill='#1f2328' stroke='#1f2328' stroke-width='2.2'/>
+<text x='40' y='1177.5' font-size='18' text-anchor='middle' font-weight='bold' fill='#ffffff' font-family='DejaVu Sans, Arial, sans-serif'>9</text>
+<text x='66' y='1178' font-size='20' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Кольцо-мишень</text>
+<text x='272' y='1178' font-size='19' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>на юбке вкруговую: бей сюда</text>
+</svg>

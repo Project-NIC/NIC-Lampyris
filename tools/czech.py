@@ -1,11 +1,11 @@
-"""The pictures of the page of questions and answers, which is in Czech.
+"""The pictures of the page of questions and answers, which is in Czech, and those of the Czech and the Russian pages.
 
 The project's own drawings with every word taken through the dictionary below, and two drawn anew with
 large letters for a phone: who speaks with whom, what a player wears. Those of the light are drawn by
 light.py, its circuits by circuits.py. A word that the dictionary has not stops it, so nothing English
-slips through; so does one that does not fit into its box.
+slips through; so does one that does not fit into its box. The Russian dictionary is russky.py.
 
-    python3 tools/czech.py             draw all the pages' pictures as X.cs.svg beside them, and into questions/, if it is there
+    python3 tools/czech.py             draw the pages' pictures as X.cs.svg and X.ru.svg beside them, and into questions/, if it is there
     python3 tools/czech.py --check     are they still as they would be drawn now
     python3 tools/czech.py <folder>    write them there, as SVG and, for the page, as PNG of twice the size
 
@@ -18,6 +18,7 @@ import subprocess
 import sys
 
 import blocks
+import russky
 import tower  # before plan, which puts calc/ first, and there is another tower.py
 import plan  # isort: skip
 from blocks import FILL, INK, KIND, MARK, SOFT, text
@@ -490,9 +491,12 @@ WANT = [
     "arena/anchor/blocks.svg",
 ]
 missing, bad, fonts = set(), [], {}
+RUSSIAN = False
 
 
-def cs(s):  # a word in Czech
+def cs(s):  # a word in Czech, or in Russian
+    if RUSSIAN:
+        return russky.picture(s)
     if s in CS:
         return CS[s]
     if re.fullmatch(r"\d\.\d (V|GHz)", s):
@@ -656,25 +660,32 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
 """
 
 
-def translated():
+PLAIN, LARGE = blocks.text, plan.text
+
+
+def translated(tongue="cs"):
     """The project's drawings: their own scripts draw them, only the words go through the dictionary. Those of the
-    questions, and all of them for the Czech pages.
+    questions, and all of them for the pages of that tongue.
     """
-    plain, large = blocks.text, plan.text
+    global RUSSIAN
+    RUSSIAN = tongue == "ru"
     blocks.wide = tower.wide = lambda s, size, bold=False: long(cs(s), size, bold)
-    blocks.text = tower.text = lambda x, y, s, *a, **k: plain(x, y, cs(s), *a, **k)
-    plan.text = lambda x, y, s, *a, **k: large(x, y, cs(s), *a, **k)
+    blocks.text = tower.text = lambda x, y, s, *a, **k: PLAIN(x, y, cs(s), *a, **k)
+    plan.text = lambda x, y, s, *a, **k: LARGE(x, y, cs(s), *a, **k)
     out, beside = {}, {}
     for name, draw in {**blocks.FILES, **tower.FILES}.items():
         d = draw()
-        beside[name.replace(".svg", ".cs.svg")] = d.svg()
+        its = name.replace(".svg", f".{tongue}.svg")
+        beside[its] = d.svg()
         if name in WANT or name in tower.FILES:
-            out[name.replace("/", "-")] = beside[name.replace(".svg", ".cs.svg")]
-        bad.extend(f"{name}: {b}" for b in d.bad)
-    beside["blocks.cs.svg"] = beside["blocks.cs.svg"].replace(">Spínač<", ">Switch<")  # there it is the network's
+            out[name.replace("/", "-")] = beside[its]
+        bad.extend(f"{its}: {b}" for b in d.bad)
+    one, net = ("Переключатель", "Коммутатор") if RUSSIAN else ("Spínač", "Switch")  # there it is the network's
+    beside[f"blocks.{tongue}.svg"] = beside[f"blocks.{tongue}.svg"].replace(f">{one}<", f">{net}<")
     # the longer word would touch the way to anchor 9, so the red start's words stand a little to the left
-    out["arena-plan.svg"] = re.sub(r"<text x='787'(?=[^>]*>(červený|start)<)", "<text x='772'", plan.draw())
-    beside["arena/plan.cs.svg"] = out["arena-plan.svg"]
+    out["arena-plan.svg"] = re.sub(r"<text x='787'(?=[^>]*>(červený|красные|start|старт)<)", "<text x='772'", plan.draw())
+    beside[f"arena/plan.{tongue}.svg"] = out["arena-plan.svg"]
+    RUSSIAN = False
     return out, beside
 
 
@@ -687,8 +698,12 @@ if __name__ == "__main__":
     files = {"system.svg": system(), "wears.svg": wears(), **ours, **light.files(), **circuits.files()}
     beside["guns/lenses.cs.svg"] = files["light-heads.svg"]
     beside.update((page.replace(".svg", ".cs.svg"), files[czech]) for czech, page, _draw in circuits.ALL)
+    beside.update(translated("ru")[1])
+    beside["guns/lenses.ru.svg"] = light.russian()
+    beside.update(circuits.russian())
     bad += light.bad
     bad += [f"not in the dictionary: {m}" for m in sorted(missing)]
+    bad += [f"not in russky.py: {m}" for m in sorted(russky.missing)]
     if bad:
         sys.exit("\n".join(bad))
     if not os.path.isdir(home) and len(sys.argv) < 2 + ("--check" in sys.argv):

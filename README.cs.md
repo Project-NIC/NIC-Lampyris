@@ -151,7 +151,7 @@ Zbytek je v [principu](PRINCIPLE.cs.md).
 
 ## Kde co najdete
 
-Stránky jsou česky i anglicky.
+Stránky jsou česky, anglicky i rusky.
 
 | stránka | co na ní je |
 |---|---|

@@ -23,6 +23,7 @@ import lens  # noqa: E402
 import numpy as np  # noqa: E402
 import plate  # noqa: E402
 import plates  # noqa: E402
+import russky  # noqa: E402
 import sensors  # noqa: E402
 
 LIGHT, SENSE = KIND["light"][0], KIND["data"][0]  # infrared light; whatever sees it
@@ -54,7 +55,7 @@ def dots(points, colour, r, ring=False):
     return [disc(x, y, r, r, "#ffffff" if ring else colour, **edge) for x, y in points]
 
 
-ENGLISH = False
+ENGLISH = RUSSIAN = False
 EN = {  # the words of the lenses
     "Dvojitá čočka ve zbrani": "The double lens in a gun",
     "dvě celé čočky za sebou v jedné trubce, z boku a v měřítku": "two whole lenses one behind the other in a tube, from the side, to scale",
@@ -70,8 +71,10 @@ EN = {  # the words of the lenses
 
 
 def say(x, y, s, size=18, anchor="start", bold=False, fill=INK, room=0):
-    if ENGLISH and not s[0].isdigit():  # a missing word stops it
+    if (ENGLISH or RUSSIAN) and not s[0].isdigit():  # a missing word stops it
         s = f"at {s[3:]}" if s.startswith("na ") else EN[s]
+    if RUSSIAN:
+        s = f"на {russky.units(s[3:])}" if s.startswith("at ") else russky.picture(s)
     if room:
         fits(s, size, bold, room)
     return text(x, y, s, size, anchor, bold, fill)
@@ -274,9 +277,10 @@ def heads():  # the double lens of a gun, either way
         ("Malá", "průměr 16,5 mm, ohnisko 65 mm", "prostředek světla roztáhne do kužele"),
         ("Velká", "průměr 34,5 mm, ohnisko 106 mm", "okraj světla srovná do tečky"),
     )
+    aside = 126 if RUSSIAN else 92
     for i, (name, what, why_) in enumerate(rows):
-        o += [say(24, y + 52 * i, name, 18, bold=True), say(92, y + 52 * i, what, 18, room=400)]
-        o.append(say(92, y + 52 * i + 23, why_, 17, fill=SOFT, room=400))
+        o += [say(24, y + 52 * i, name, 18, bold=True), say(aside, y + 52 * i, what, 18, room=400)]
+        o.append(say(aside, y + 52 * i + 23, why_, 17, fill=SOFT, room=400))
     cx, cy, k = 600, y + 44, 4.2
     edge = {"stroke": INK, "stroke_width": 2}
     for r_, fill in ((17.25 * k, "#b9a7e6"), (8.25 * k, "#e7dff5")):
@@ -454,6 +458,14 @@ def files():
         "light-numbers.svg": numbers(),
         "light-armour.svg": armour(),
     }
+
+
+def russian():
+    global RUSSIAN
+    RUSSIAN = True
+    svg = heads()
+    RUSSIAN = False
+    return svg
 
 
 if __name__ == "__main__":
