@@ -1,0 +1,84 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='765' viewBox='0 0 1000 765'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+</defs>
+<rect width='1000' height='765' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The main unit — the blocks</text>
+<polyline points='87.5,190 87.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='224.5,190 224.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='362.5,190 362.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='499.5,190 499.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='637.5,190 637.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='774.5,190 774.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='912.5,190 912.5,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='140,320 140,250' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='545,250 545,320' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='420,365 360,365' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='850,320 850,250' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='245,470 245,410' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='245,590 245,530' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='850,590 850,530' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='70,410 70,590' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<rect x='30' y='190' width='940' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='216' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The connectors</text>
+<text x='500' y='234' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>in every link: data there, data back, a pair for the PPS, the battery's voltage</text>
+<rect x='30' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='87.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Head</text>
+<rect x='167' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='224.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Chest</text>
+<rect x='305' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='362.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Back</text>
+<rect x='442' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='499.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Left arm</text>
+<rect x='580' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='637.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Right arm</text>
+<rect x='717' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='774.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Left leg</text>
+<rect x='855' y='70' width='115' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='912.5' y='105' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Right leg</text>
+<rect x='30' y='320' width='330' height='90' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='195' y='352' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>STM32H563VGT6</text>
+<text x='195' y='370' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the cycle, the links,</text>
+<text x='195' y='388' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the supplies</text>
+<rect x='130' y='470' width='230' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='245' y='496' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933, TPS7A2033</text>
+<text x='245' y='514' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>buck 4.0 V, then LDO 3.3 V</text>
+<rect x='420' y='320' width='250' height='90' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='545' y='352' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>THVD1424</text>
+<text x='545' y='370' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>hears the PPS; its pair goes</text>
+<text x='545' y='388' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>from the head to all</text>
+<rect x='730' y='320' width='240' height='210' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='850' y='403' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Seven TPS25961</text>
+<text x='850' y='421' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>electronic fuses,</text>
+<text x='850' y='439' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>one for every link,</text>
+<text x='850' y='457' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>switched on one by one</text>
+<rect x='30' y='590' width='940' height='50' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='620' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The battery and its charging</text>
+<rect x='72.28' y='277' width='135.44' height='16' fill='#ffffff'/>
+<text x='140' y='289' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>TX, RX seven times</text>
+<rect x='530.38' y='277' width='29.24' height='16' fill='#ffffff'/>
+<text x='545' y='289' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>PPS</text>
+<rect x='821.22' y='277' width='57.56' height='16' fill='#ffffff'/>
+<text x='850' y='289' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>battery</text>
+<rect x='223.3' y='432' width='43.4' height='16' fill='#ffffff'/>
+<text x='245' y='444' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>3.3 V</text>
+<rect x='216.22' y='552' width='57.56' height='16' fill='#ffffff'/>
+<text x='245' y='564' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>battery</text>
+<rect x='821.22' y='552' width='57.56' height='16' fill='#ffffff'/>
+<text x='850' y='564' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>battery</text>
+<rect x='48.3' y='476' width='43.4' height='48' fill='#ffffff'/>
+<text x='70' y='488' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>USB,</text>
+<text x='70' y='504' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>I2C,</text>
+<text x='70' y='520' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>SMBus</text>
+<line x1='20' y1='731' x2='54' y2='731' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='735' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>supply</text>
+<line x1='124.47999999999999' y1='731' x2='158.48' y2='731' stroke='#175cd3' stroke-width='2'/>
+<text x='166.48' y='735' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>signals and data</text>
+<rect x='20' y='689' width='34' height='18' rx='4' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='62' y='703' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the same elsewhere, or on a cable</text>
+<rect x='315.64' y='689' width='34' height='18' rx='4' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='357.64' y='703' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>only in the main unit</text>
+<text x='20' y='675' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The cells, their guard, the charger and the magnetic connector have a picture of their own.</text>
+<text x='20' y='755' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The parts and the values: the page beside this picture.</text>
+</svg>

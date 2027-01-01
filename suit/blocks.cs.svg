@@ -1,0 +1,74 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='715' viewBox='0 0 1000 715'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+</defs>
+<rect width='1000' height='715' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Oblek: jedna hlavní jednotka a sedm částí těla</text>
+<polyline points='500,130 500,195' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='500,550 500,485' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='370,227.5 260,227.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='630,227.5 740,227.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='370,302.5 260,302.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='630,302.5 740,302.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='370,377.5 260,377.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='630,377.5 740,377.5' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='740,452.5 630,452.5' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<rect x='370' y='60' width='260' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='91' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Hlava</text>
+<text x='500' y='109' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>UWB, čidlo světla, motorek</text>
+<rect x='370' y='195' width='260' height='290' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='309' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Hlavní jednotka</text>
+<text x='500' y='327' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>mezi lopatkami:</text>
+<text x='500' y='345' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>procesor, nabíječka, napájení,</text>
+<text x='500' y='363' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>pojistka na každou linku,</text>
+<text x='500' y='381' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>hvězda taktu PPS</text>
+<rect x='370' y='550' width='260' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='500' y='581' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Opasek</text>
+<text x='500' y='599' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>články, hlídač, tlačítko</text>
+<rect x='30' y='195' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='145' y='223.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Levá ruka</text>
+<text x='145' y='241.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>rádio ke zbrani, motorek</text>
+<rect x='740' y='195' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='223.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Pravá ruka</text>
+<text x='855' y='241.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>rádio ke zbrani, motorek</text>
+<rect x='30' y='270' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='145' y='298.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Hruď</text>
+<text x='145' y='316.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>i s břichem</text>
+<rect x='740' y='270' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='298.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Záda</text>
+<text x='855' y='316.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>i s bedry</text>
+<rect x='30' y='345' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='145' y='373.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Levá noha</text>
+<text x='145' y='391.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>motorek</text>
+<rect x='740' y='345' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='373.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Pravá noha</text>
+<text x='855' y='391.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>motorek</text>
+<rect x='740' y='420' width='230' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='855' y='448.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Magnetický konektor</text>
+<text x='855' y='466.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>nabíjení a USB</text>
+<rect x='467.627' y='154.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='500' y='166.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='462.327' y='509.5' width='75.3469' height='16' fill='#ffffff'/>
+<text x='500' y='521.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>7 V, SMBus</text>
+<rect x='282.627' y='206.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='315' y='218.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='652.627' y='206.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='685' y='218.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='282.627' y='281.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='315' y='293.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='652.627' y='281.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='685' y='293.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='282.627' y='356.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='315' y='368.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='652.627' y='356.5' width='64.7453' height='16' fill='#ffffff'/>
+<text x='685' y='368.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>data, PPS</text>
+<rect x='637.117' y='431.5' width='95.7656' height='16' fill='#ffffff'/>
+<text x='685' y='443.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>5, 9 nebo 12 V</text>
+<line x1='20' y1='681' x2='54' y2='681' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='685' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>napájení</text>
+<line x1='133.5875' y1='681' x2='167.5875' y2='681' stroke='#175cd3' stroke-width='2'/>
+<text x='175.588' y='685' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>signály a data</text>
+<text x='20' y='661' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Každá část má desku s vlastním procesorem a jednu linku, všech sedm stejně. Co kdo nechce, to nezapojí.</text>
+<text x='20' y='705' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'></text>
+</svg>

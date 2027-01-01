@@ -1,0 +1,30 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='400' viewBox='0 0 1000 400'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+</defs>
+<rect width='1000' height='400' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The server — the blocks</text>
+<polyline points='250,120 480,120' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='250,265 480,265' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<rect x='30' y='80' width='220' height='80' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='140' y='107' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The switch</text>
+<text x='140' y='125' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>one cable; from it</text>
+<text x='140' y='143' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>to the anchors</text>
+<rect x='30' y='230' width='220' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='140' y='261' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>USB-C supply</text>
+<text x='140' y='279' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>5 V, 5 A</text>
+<rect x='480' y='80' width='300' height='220' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='630' y='168' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Raspberry Pi 5</text>
+<text x='630' y='186' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>8 GB, a microSD card:</text>
+<text x='630' y='204' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the places, the messages,</text>
+<text x='630' y='222' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the keys, the games</text>
+<rect x='332.68' y='99' width='64.64' height='16' fill='#ffffff'/>
+<text x='365' y='111' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>Ethernet</text>
+<line x1='20' y1='366' x2='54' y2='366' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='370' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>supply</text>
+<line x1='124.47999999999999' y1='366' x2='158.48' y2='366' stroke='#175cd3' stroke-width='2'/>
+<text x='166.48' y='370' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>signals and data</text>
+<text x='20' y='346' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The program of the link is ours, the application is not a part of the project.</text>
+<text x='20' y='390' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The parts and the values: the page beside this picture.</text>
+</svg>

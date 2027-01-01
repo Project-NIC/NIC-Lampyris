@@ -1,0 +1,6 @@
+{
+  "name": "lampyris-armour",
+  "private": true,
+  "description": "Draws the armour of Lampyris on a human figure and counts what it covers",
+  "dependencies": { "three": "0.170.0" }
+}

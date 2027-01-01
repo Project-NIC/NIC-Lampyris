@@ -1,0 +1,71 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='940' viewBox='0 0 720 940'>
+<defs><marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker><marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker><marker id='light' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#6941c6'/></marker><marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker><marker id='part' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs><rect width='720' height='940' fill='#ffffff'/>
+<text x='24' y='40' font-size='26' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Hlava, která čte</text>
+<text x='24' y='70' font-size='18' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>platí, když svítí oblek; zbytek zbraně se nemění</text>
+<rect x='24' y='760' width='436' height='92' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='242' y='792' font-size='21' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX</text>
+<text x='242' y='813.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>procesor zbraně s UWB: zná čas a dělá z něj takt</text>
+<text x='242' y='835' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>PPS, 16× za vteřinu; zásah pošle dál rádiem</text>
+<rect x='496' y='760' width='200' height='92' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='596' y='792' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>BQ25798</text>
+<text x='596' y='813.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>nabíječka zbraně,</text>
+<text x='596' y='835' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>5,6 až 7,5 V</text>
+<rect x='24' y='92' width='436' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='242' y='124.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>dvojitá čočka</text>
+<text x='242' y='146' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>malá 16,5 mm a velká 34,5 mm</text>
+<rect x='24' y='250' width='200' height='104' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='124' y='288' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>dírka 1,6 mm</text>
+<text x='124' y='309.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>a před ní filtr</text>
+<text x='124' y='331' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>940 nm, CBP940</text>
+<rect x='260' y='250' width='200' height='104' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='288' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>VBPW34FAS</text>
+<text x='360' y='309.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>PIN fotodioda; baterka</text>
+<text x='360' y='331' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>přes filtr a 680 kΩ</text>
+<rect x='496' y='250' width='200' height='104' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='596' y='288' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>OPA2365</text>
+<text x='596' y='309.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>proud na napětí, 1 MΩ;</text>
+<text x='596' y='331' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>2. půlka drží 1,65 V</text>
+<rect x='496' y='430' width='200' height='92' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='596' y='462' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>ADS8864</text>
+<text x='596' y='483.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>převodník 16 bitů,</text>
+<text x='596' y='505' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>304 640× za vteřinu</text>
+<rect x='24' y='430' width='436' height='138' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='242' y='474.5' font-size='21' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>STM32H523CCU6</text>
+<text x='242' y='496' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>jen čte světlo: 16 vzorků na každý bit,</text>
+<text x='242' y='517.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>skládá z nich rámec obleku a pozná,</text>
+<text x='242' y='539' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>čí okno a která část těla to byla</text>
+<rect x='496' y='612' width='200' height='76' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='596' y='646.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933</text>
+<text x='596' y='668' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>a 2× TPS7A2033, 3,3 V</text>
+<polyline points='690,128 460,128' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
+<polyline points='124,164 124,250' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
+<polyline points='224,302.0 260,302.0' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
+<polyline points='460,302.0 496,302.0' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='596.0,354 596.0,430' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='496,476.0 460,476.0' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='596.0,612 596.0,522' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='496,650 420,650 420,568' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='596.0,760 596.0,688' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='100,760 100,568' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='230,568 230,760' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='350,760 350,568' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<text x='24' y='886' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Když puška usne, usne i hlava. Filtr a typ převodníku jsou návrh.</text>
+<text x='24' y='912' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>K tomu krystal 16 MHz a konektor JST GH na první program.</text>
+<rect x='532' y='119' width='87' height='19' fill='#ffffff'/>
+<text x='575' y='133' font-size='16' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>z obleku</text>
+<rect x='90' y='198' width='68' height='19' fill='#ffffff'/>
+<text x='124' y='212' font-size='16' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>světlo</text>
+<text x='478' y='290' font-size='11' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>1,5 nF</text>
+<rect x='459' y='453' width='39' height='19' fill='#ffffff'/>
+<text x='478' y='467' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>SPI</text>
+<rect x='57' y='655' width='87' height='19' fill='#ffffff'/>
+<text x='100' y='669' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>takt PPS</text>
+<rect x='201' y='646' width='58' height='19' fill='#ffffff'/>
+<text x='230' y='660' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>UART:</text>
+<rect x='182' y='665' width='96' height='19' fill='#ffffff'/>
+<text x='230' y='679' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>kdo a kam</text>
+<rect x='326' y='691' width='48' height='19' fill='#ffffff'/>
+<text x='350' y='705' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>I2C:</text>
+<rect x='302' y='710' width='96' height='19' fill='#ffffff'/>
+<text x='350' y='724' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>nastavení</text>
+</svg>

@@ -1,0 +1,151 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='1200' viewBox='0 0 1200 1200'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+<marker id='part' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker>
+</defs>
+<rect width='1200' height='1200' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The tower — the whole circuit</text>
+<polyline points='140,140 140,200' fill='none' stroke='#57606a' stroke-width='2' marker-end='url(#part)'/>
+<polyline points='340,80 290,80 290,210 240,210' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='560,80 610,80 610,210 660,210' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='780,200 780,140' fill='none' stroke='#57606a' stroke-width='2' marker-end='url(#part)'/>
+<polyline points='960,235 900,235' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='240,235 340,235' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='85,270 85,350' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='240,255 290,255 290,340 340,340' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='230,270 230,500' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='210,385 660,385' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='560,340 610,340 610,255 660,255' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='660,235 560,235' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='770,350 770,270' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='890,270 890,500' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='75,550 75,800' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='400,550 400,620' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='700,550 700,620' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='850,550 850,740' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='400,680 400,740' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='700,680 700,740' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='600,770 500,770' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='600,835 240,835' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='900,770 990,770' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='900,855 990,855' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='1145,550 1145,820' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='600,900 500,900' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='670,930 670,1010' fill='none' stroke='#57606a' stroke-width='2' marker-end='url(#part)'/>
+<polyline points='840,930 840,1010' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<rect x='40' y='70' width='200' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='140' y='101' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Button, tester</text>
+<text x='140' y='119' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>on and off, how full</text>
+<rect x='340' y='70' width='220' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='450' y='101' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Magnetic connector</text>
+<text x='450' y='119' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>charging, USB; NIV1161</text>
+<rect x='660' y='70' width='240' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='780' y='101' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Red LED</text>
+<text x='780' y='119' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>its state</text>
+<rect x='40' y='200' width='200' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='140' y='231' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>3 × LiFePO4</text>
+<text x='140' y='249' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>BQ40Z50-R2, BQ25798</text>
+<rect x='340' y='200' width='220' height='70' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='450' y='231' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Servo of the turning</text>
+<text x='450' y='249' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Feetech STS3250</text>
+<rect x='660' y='200' width='240' height='70' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='780' y='231' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>STM32H743</text>
+<text x='780' y='249' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the base's processor</text>
+<rect x='960' y='200' width='200' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='1060' y='231' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>LTR-329ALS-01</text>
+<text x='1060' y='249' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the light round about</text>
+<rect x='40' y='350' width='170' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='125' y='381' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>3 × TPS62933</text>
+<text x='125' y='399' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>3.3 V, one a radar</text>
+<rect x='340' y='295' width='220' height='50' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='450' y='316' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933</text>
+<text x='450' y='334' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>3.3 V</text>
+<rect x='660' y='350' width='220' height='70' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='770' y='381' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>3 × IWRL6432WMOD</text>
+<text x='770' y='399' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>60 GHz, fixed, all round</text>
+<rect x='40' y='500' width='1120' height='50' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='600' y='521' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The slip ring</text>
+<text x='600' y='539' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>12 circuits of 2 A: battery, with a filter on each side, and RS-485 by a THVD1424 on each side</text>
+<rect x='300' y='620' width='200' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='400' y='646' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933</text>
+<text x='400' y='664' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>5 V</text>
+<rect x='600' y='620' width='200' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='700' y='637' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>2 × TPS62933</text>
+<text x='700' y='655' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>3.3 V; 4.0 V, 2 × TPS7A2033</text>
+<text x='700' y='673' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>for UWB and the lidar</text>
+<rect x='40' y='800' width='200' height='70' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='140' y='831' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Servo of the tilt</text>
+<text x='140' y='849' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Feetech STS3250</text>
+<rect x='300' y='740' width='200' height='60' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='400' y='766' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>IWR6843ISK</text>
+<text x='400' y='784' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>60–64 GHz, to 15 m</text>
+<rect x='600' y='740' width='300' height='190' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='750' y='831' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>STM32H743</text>
+<text x='750' y='849' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the head's processor</text>
+<rect x='990' y='740' width='135' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='1057.5' y='766' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX</text>
+<text x='1057.5' y='784' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>UWB, the time</text>
+<rect x='990' y='820' width='180' height='70' rx='8' fill='#ffffff' stroke='#1f2328' stroke-width='1.4' stroke-dasharray='8 5'/>
+<text x='1080' y='842' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The barrel</text>
+<text x='1080' y='860' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>it shines, or reads</text>
+<text x='1080' y='878' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>TMP1075: optional</text>
+<rect x='300' y='870' width='200' height='100' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='400' y='898' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The target ring</text>
+<text x='400' y='916' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>16 × TSDP34156; if the</text>
+<text x='400' y='934' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>suit shines, a strip, too,</text>
+<text x='400' y='952' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>with a TPS62933</text>
+<rect x='580' y='1010' width='160' height='60' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='660' y='1036' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>White LED</text>
+<text x='660' y='1054' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the beacon</text>
+<rect x='780' y='1010' width='190' height='60' rx='8' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='875' y='1036' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>SDM18</text>
+<text x='875' y='1054' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the map of partitions</text>
+<rect x='595.38' y='137' width='29.24' height='16' fill='#ffffff'/>
+<text x='610' y='149' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>USB</text>
+<rect x='915.38' y='214' width='29.24' height='16' fill='#ffffff'/>
+<text x='930' y='226' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>I2C</text>
+<rect x='257.68' y='214' width='64.64' height='16' fill='#ffffff'/>
+<text x='290' y='226' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>TPS25946</text>
+<rect x='176.44' y='438' width='107.12' height='32' fill='#ffffff'/>
+<text x='230' y='450' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>TPS25946</text>
+<text x='230' y='466' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>4 + 4 circuits</text>
+<rect x='413.3' y='364' width='43.4' height='16' fill='#ffffff'/>
+<text x='435' y='376' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>3.3 V</text>
+<rect x='574.14' y='214' width='71.72' height='16' fill='#ffffff'/>
+<text x='610' y='226' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>servo bus</text>
+<rect x='755.38' y='302' width='29.24' height='16' fill='#ffffff'/>
+<text x='770' y='314' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>SPI</text>
+<rect x='864.76' y='446' width='50.48' height='16' fill='#ffffff'/>
+<text x='890' y='458' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>RS-485</text>
+<rect x='42.68' y='667' width='64.64' height='16' fill='#ffffff'/>
+<text x='75' y='679' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>TPS25946</text>
+<rect x='824.76' y='637' width='50.48' height='16' fill='#ffffff'/>
+<text x='850' y='649' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>RS-485</text>
+<rect x='678.3' y='702' width='43.4' height='16' fill='#ffffff'/>
+<text x='700' y='714' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>3.3 V</text>
+<rect x='517.68' y='749' width='64.64' height='16' fill='#ffffff'/>
+<text x='550' y='761' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>2 × UART</text>
+<rect x='384.14' y='814' width='71.72' height='16' fill='#ffffff'/>
+<text x='420' y='826' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>servo bus</text>
+<rect x='909.14' y='749' width='71.72' height='16' fill='#ffffff'/>
+<text x='945' y='761' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>UART, PPS</text>
+<rect x='1116.22' y='623' width='57.56' height='16' fill='#ffffff'/>
+<text x='1145' y='635' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>battery</text>
+<rect x='517.68' y='879' width='64.64' height='16' fill='#ffffff'/>
+<text x='550' y='891' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>16 wires</text>
+<rect x='821.84' y='962' width='36.32' height='16' fill='#ffffff'/>
+<text x='840' y='974' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>UART</text>
+<line x1='20' y1='1166' x2='54' y2='1166' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='1170' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>supply</text>
+<line x1='124.47999999999999' y1='1166' x2='158.48' y2='1166' stroke='#175cd3' stroke-width='2'/>
+<text x='166.48' y='1170' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>signals and data</text>
+<line x1='299.76' y1='1166' x2='333.76' y2='1166' stroke='#57606a' stroke-width='2'/>
+<text x='341.76' y='1170' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>switch, lamp or motor</text>
+<rect x='20' y='1124' width='34' height='18' rx='4' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='62' y='1138' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the same as in the other things of the game</text>
+<rect x='386.44' y='1124' width='34' height='18' rx='4' fill='#fff4d6' stroke='#1f2328' stroke-width='1.4'/>
+<text x='428.44' y='1138' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>only the tower has it</text>
+<text x='20' y='1110' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Above the slip ring: the fixed base; its processor also sets the guard and the charger. Below it: the part that turns on and on.</text>
+<text x='20' y='1190' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>A dashed box is not decided. The parts and the values: the page beside this picture.</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='1160' viewBox='0 0 720 1160'>
+<defs><marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker><marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker><marker id='light' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#6941c6'/></marker><marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker><marker id='part' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs><rect width='720' height='1160' fill='#ffffff'/>
+<text x='24' y='40' font-size='26' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>A part of the body that sees</text>
+<text x='24' y='70' font-size='18' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>if the gun shines; the same board on all seven parts</text>
+<rect x='24' y='92' width='672' height='104' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='130' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TSDP34156</text>
+<text x='360' y='151.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'></text>
+<text x='360' y='173' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>27 on an arm and on a leg, else 18; 32 at the most</text>
+<ellipse cx='106.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='120.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='134.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='148.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='162.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='176.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='190.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='204.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='218.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='302.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='316.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='330.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='344.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='358.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='372.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='386.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='400.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='414.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='498.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='512.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='526.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='540.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='554.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='568.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='582.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='596.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<ellipse cx='610.0' cy='146.0' rx='4.0' ry='4.0' fill='#ffffff' stroke='#175cd3' stroke-width='3'/>
+<rect x='260' y='262' width='436' height='210' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='478' y='353' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>not fitted</text>
+<text x='478' y='374.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>room for the suit's light:</text>
+<text x='478' y='396' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933, AO3400A, UCC27517</text>
+<rect x='24' y='540' width='672' height='96' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='574' font-size='21' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>STM32H523RET6</text>
+<text x='360' y='595.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>looks at all the sensors, 228 480 times a second,</text>
+<text x='360' y='617' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>finds 11011 or 11101, and the window says who it was</text>
+<polyline points='124,196 124,540' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<rect x='62' y='706' width='168' height='106' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='146' y='746' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>radio</text>
+<text x='146' y='766.5' font-size='15' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>E73 on the arms,</text>
+<text x='146' y='787' font-size='15' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX: head</text>
+<rect x='260' y='706' width='200' height='106' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='745' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>THVD1424</text>
+<text x='360' y='766.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>hears the PPS;</text>
+<text x='360' y='788' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>on the head gives it</text>
+<rect x='496' y='706' width='200' height='106' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='596' y='734.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>motor</text>
+<text x='596' y='756' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>LCM1027A2445F,</text>
+<text x='596' y='777.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>TPS7A2033;</text>
+<text x='596' y='799' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>not on the chest</text>
+<polyline points='146.0,636 146.0,706' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)' marker-start='url(#data)'/>
+<polyline points='360.0,706 360.0,636' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='260,793.0 230,793.0' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='596.0,636 596.0,706' fill='none' stroke='#57606a' stroke-width='3' marker-end='url(#part)'/>
+<rect x='400' y='866' width='296' height='72' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='548' y='898.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933, TPS7A2033</text>
+<text x='548' y='920' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>buck 4.0 V, then LDO 3.3 V</text>
+<polyline points='478,866 478,636' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='596.0,866 596.0,812' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<rect x='24' y='1010' width='672' height='66' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='1039.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Molex Picoflex, 8 wires</text>
+<text x='360' y='1061' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the link to the main unit: battery, data, PPS</text>
+<polyline points='548.0,1010 548.0,938' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='330,1010 330,812' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='42,636 42,1010' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)' marker-start='url(#data)'/>
+<text x='24' y='1106' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>It tells the main unit who hit this part, and when.</text>
+<text x='24' y='1132' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>And a crystal of 16 MHz, and JST GH for the first program.</text>
+<rect x='90' y='359' width='68' height='19' fill='#ffffff'/>
+<text x='124' y='373' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>a wire</text>
+<rect x='81' y='378' width='87' height='19' fill='#ffffff'/>
+<text x='124' y='392' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>for each</text>
+<rect x='122' y='662' width='48' height='19' fill='#ffffff'/>
+<text x='146' y='676' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>UART</text>
+<rect x='341' y='662' width='39' height='19' fill='#ffffff'/>
+<text x='360' y='676' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>PPS</text>
+<rect x='581' y='662' width='29' height='19' fill='#ffffff'/>
+<text x='596' y='676' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>on</text>
+<rect x='509' y='965' width='77' height='19' fill='#ffffff'/>
+<text x='548' y='979' font-size='16' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>battery</text>
+<rect x='311' y='891' width='39' height='19' fill='#ffffff'/>
+<text x='330' y='905' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>PPS</text>
+<rect x='24' y='931' width='48' height='19' fill='#ffffff'/>
+<text x='48' y='945' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>UART</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='940' viewBox='0 0 720 940'>
+<defs><marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker><marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker><marker id='light' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#6941c6'/></marker><marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker><marker id='part' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='5.5' markerHeight='5.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs><rect width='720' height='940' fill='#ffffff'/>
+<text x='24' y='40' font-size='26' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The head that shines</text>
+<text x='24' y='70' font-size='18' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>if the gun shines; the rest of the gun stays the same</text>
+<rect x='24' y='760' width='436' height='92' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='242' y='792' font-size='21' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX</text>
+<text x='242' y='813.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the gun's processor with UWB: it has the time</text>
+<text x='242' y='835' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>and sends 11011 in its window by itself</text>
+<rect x='496' y='760' width='200' height='92' rx='10' fill='#f6f8fa' stroke='#1f2328' stroke-width='2'/>
+<text x='596' y='792' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>BQ25798</text>
+<text x='596' y='813.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>the gun's charger,</text>
+<text x='596' y='835' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>5.6 to 7.5 V</text>
+<rect x='24' y='92' width='436' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='242' y='124.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>two lenses</text>
+<text x='242' y='146' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>16.5 mm and 34.5 mm across</text>
+<rect x='24' y='250' width='200' height='92' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='124' y='282' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>SFH 4725AS A01</text>
+<text x='124' y='303.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>infrared LED,</text>
+<text x='124' y='325' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>10 Ω before it</text>
+<rect x='260' y='250' width='200' height='92' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='282' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933</text>
+<text x='360' y='303.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>buck, the voltage</text>
+<text x='360' y='325' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>of the LED</text>
+<rect x='24' y='500' width='200' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='124' y='532.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>AO3400A</text>
+<text x='124' y='554' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>switches the flashes</text>
+<rect x='260' y='500' width='200' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='360' y='532.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>MCP4017</text>
+<text x='360' y='554' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>sets the strength</text>
+<rect x='496' y='500' width='200' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2' stroke-dasharray='8 5'/>
+<text x='596' y='532.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TMP1075</text>
+<text x='596' y='554' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>warmth, optional</text>
+<polyline points='124.0,250 124.0,164' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
+<polyline points='460,128 690,128' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
+<polyline points='260,296.0 224,296.0' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='124.0,342 124.0,500' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='360.0,500 360.0,342' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='124,760 124,572' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='360,760 360,572' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='556,572 556,690 440,690 440,760' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='696,806 709,806 709,296 460,296' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<text x='24' y='886' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The voltage sets how strongly it shines; the flashes stay as long.</text>
+<text x='24' y='912' font-size='17' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>It needs no PPS: the processor that has the UWB shines itself.</text>
+<rect x='95' y='198' width='58' height='19' fill='#ffffff'/>
+<text x='124' y='212' font-size='16' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>light</text>
+<rect x='517' y='119' width='116' height='19' fill='#ffffff'/>
+<text x='575' y='133' font-size='16' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>to the suit</text>
+<rect x='336' y='412' width='48' height='19' fill='#ffffff'/>
+<text x='360' y='426' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>sets</text>
+<rect x='61' y='657' width='125' height='19' fill='#ffffff'/>
+<text x='124' y='671' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>code, 57 kHz</text>
+<rect x='341' y='657' width='39' height='19' fill='#ffffff'/>
+<text x='360' y='671' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>I2C</text>
+</svg>

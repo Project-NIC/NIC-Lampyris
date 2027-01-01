@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: #fff; }
+  #picture { position: relative; display: inline-block; background: #fff; font-family: "DejaVu Sans", Verdana, sans-serif; color: #1f2328; }
+  #stage canvas { display: block; }
+  #over { position: absolute; left: 0; top: 0; }
+  .t { font-size: 27px; font-weight: 700; }
+  .s { font-size: 17px; fill: #57606a; }
+  .l { font-size: 18px; font-weight: 700; }
+  .v { font-size: 18px; font-weight: 700; fill: #1f2328; }
+  .g { font-size: 15px; fill: #1f2328; }
+</style>
+</head>
+<body>
+<div id="picture"><div id="stage"></div><svg id="over" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { render } from '/figure.js';
+const extra = JSON.parse(new URLSearchParams(location.search).get('o') || '{}');
+const o = Object.assign({
+  width: 1000, height: 930, fov: 17, dpr: window.devicePixelRatio,
+  camera: [0, 1.25, 7.9], look: [0, 0.975, 0],
+  figures: [{ x: -0.62, turn: 24 }, { x: 0.62, turn: 180 + 24 }],
+  labels: true, title: 'Armour of matt plates', sub: 'eleven plates between the joints, the joints stay free',
+}, extra);
+try {
+  const a = await render(o);
+  const svg = document.getElementById('over');
+  svg.setAttribute('width', o.width); svg.setAttribute('height', o.height);
+  const E = (tag, at, text) => {
+    const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const k in at) e.setAttribute(k, at[k]);
+    if (text) e.textContent = text;
+    svg.appendChild(e); return e;
+  };
+  if (o.title) {
+    E('text', { x: 28, y: 46, class: 't' }, o.title);
+    E('text', { x: 28, y: 74, class: 's' }, o.sub);
+  }
+  if (o.captions) a.forEach((f, i) => E('text', { x: f.base[0], y: o.height - 24, class: 'v', 'text-anchor': 'middle' }, o.captions[i]));
+  if (o.labels && a.length === 2 && a[0].chest) {
+    const [F, B] = a;
+    const vy = o.height - (o.legend ? 78 : 24);
+    E('text', { x: F.base[0], y: vy, class: 'v', 'text-anchor': 'middle' }, o.cs ? 'zepředu' : 'from the front');
+    E('text', { x: B.base[0], y: vy, class: 'v', 'text-anchor': 'middle' }, o.cs ? 'zezadu' : 'from behind');
+    const mid = (F.base[0] + B.base[0]) / 2;
+    const dot = (p) => E('circle', { cx: p[0], cy: p[1], r: 3.2, fill: '#57606a' });
+    const inL = (p) => [p[0] - 10, p[1]], inR = (p) => [p[0] + 10, p[1]];
+    // the labels between the figures: one name, a line to each figure
+    const list = (o.wiringLabels || o.noNames) ? [] : [['helma', [F.helmet[0] + 32, F.helmet[1] + 18], [B.helmet[0] - 30, B.helmet[1] + 18], -10]];
+    if (o.wiringLabels && !o.noNames) {
+      list.push(['the helmet’s board', null, B.boardHelmet, 0]);
+      list.push(['the chest’s board', F.boardChest, null, 0]);
+      list.push(['the main unit', null, B.mainUnit, 0]);
+      list.push(['the arm’s board', F.boardWristL, B.boardWristL, 0]);
+      list.push(['the back’s board', null, B.boardBack, 0], ['the cells at the waist', null, B.cells, 0]);
+      list.push(['the leg’s board', F.boardLegL, B.boardLegL, 0]);
+    }
+    if (o.linkLabels) {
+      list.push([o.cs ? 'deska helmy' : 'the helmet’s board', null, B.boardHelmet, 0], [o.cs ? 'deska hrudi' : 'the chest’s board', F.boardChest, null, 0], [o.cs ? 'hlavní jednotka' : 'the main unit', null, B.mainUnit, 0], [o.cs ? 'deska zad' : 'the back’s board', null, B.boardBack, 0], [o.cs ? 'články na opasku' : 'the cells at the waist', null, B.cells, 0]);
+      list.push([o.cs ? 'deska ruky' : 'the arm’s board', F.boardArmL, B.boardArmL, 0], [o.cs ? 'rádio' : 'a radio', F.radioL, B.radioL, 6], [o.cs ? 'deska nohy' : 'the leg’s board', F.boardLegL, B.boardLegL, 0]);
+    }
+    const both = (name, key, dy = 0) => { if (!o.wiringLabels && !o.noNames && F[key + '_right'] && B[key + '_left']) list.push([name, inL(F[key + '_right']), inR(B[key + '_left']), dy]); };
+    if (!o.wiringLabels && !o.noNames && F.neck && B.neck) list.push(['neck guard', [F.neck[0] + 26, F.neck[1] + 6], [B.neck[0] - 30, B.neck[1] + 4], -8]);
+    if (!o.wiringLabels && !o.noNames && F.collar_right && B.collarB_left) list.push(['collar', inL(F.collar_right), inR(B.collarB_left), -4]); else both('collar', 'collar', -4); both('shoulder', 'shoulderL'); both('upper arm', 'upperL'); both('elbow', 'elbowL'); both('forearm', 'foreL');
+    both('helmet’s band', 'shikoro', 4); both('shoulder plate', 'sodeL');
+    both('wrist', 'wristL', 6); both(o.gloveName || 'hand', 'handL', 16); both('hip', 'hipL'); both('thigh', 'thighL'); both('knee', 'kneeL'); both('shin', 'shinL');
+    both('ankle', 'ankleL'); both('strap on the boot', 'instepL', 8);
+    const count = o.sensorLabels; // the sensors of every piece, by its name in the picture
+    if (count) {
+      list.push([count.helmet, [F.helmet[0] + 32, F.helmet[1] + 10], [B.helmet[0] - 30, B.helmet[1] + 10], 0], [count.neck, [F.neck[0] + 20, F.neck[1] + 6], [B.neck[0] - 20, B.neck[1] + 4], 0]);
+      for (const k of ['upper', 'fore', 'hand', 'thigh', 'shin', 'instep']) if (F[k + 'L_right'] && B[k + 'L_left']) list.push([count[k], inL(F[k + 'L_right']), inR(B[k + 'L_left']), 0]);
+    }
+    const rows = list.map(([name, p, q, dy]) => ({ name, p, q, y: ((p || q)[1] + (q || p)[1]) / 2 + dy })).sort((r, s2) => r.y - s2.y);
+    const gap = 31;
+    for (let pass = 0; pass < 20; pass++) for (let i = 1; i < rows.length; i++) {
+      const d = rows[i].y - rows[i - 1].y;
+      if (d < gap) { const m = (gap - d) / 2; rows[i - 1].y -= m; rows[i].y += m; }
+    }
+    for (const r of rows) {
+      const t = E('text', { x: mid, y: r.y + 6, class: 'l', 'text-anchor': 'middle' }, r.name);
+      const w = t.getBBox().width / 2 + 8;
+      for (const p of [r.p, r.q]) {
+        if (!p) continue;
+        E('line', { x1: p[0] < mid ? mid - w : mid + w, y1: r.y, x2: p[0], y2: p[1], stroke: '#57606a', 'stroke-width': 1.3 });
+        dot(p);
+      }
+    }
+    const side = (name, p, x, anchor) => {
+      if (!p) return;
+      const t = E('text', { x, y: p[1] + 6, class: 'l', 'text-anchor': anchor }, name);
+      const w = t.getBBox().width + 8;
+      E('line', { x1: anchor === 'start' ? x + w : x - w, y1: p[1], x2: p[0], y2: p[1], stroke: '#57606a', 'stroke-width': 1.3 });
+      dot(p);
+    };
+    if (count) {
+      side(count.chest, F.chest, 20, 'start'); side(count.belly, F.belly1, 20, 'start'); side(count.sides, F.waistR, 20, 'start'); side(count.lowF, F.lowF, 20, 'start');
+      side(count.back, B.back, o.width - 20, 'end'); side(count.ribs, B.back1, o.width - 20, 'end'); side(count.lowB, B.lowB, o.width - 20, 'end');
+    }
+    if (o.wiringLabels || o.noNames) {
+    } else {
+    side('chest', F.chest, 40, 'start'); side('belly', F.belly2 || F.belly, 40, 'start'); side('groin', F.groin, 40, 'start'); side('skirt', F.skirtFR, 40, 'start');
+    side('back', B.back, o.width - 40, 'end'); side('loins', B.loins2 || B.loins, o.width - 40, 'end'); side('seat', B.seat, o.width - 40, 'end'); side('skirt', B.skirtBL, o.width - 40, 'end');
+    }
+  }
+  if (o.legend) {
+    // what the colours mean, in two rows under the figures
+    const items = o.legendItems || [['box', '#2a2f37', 'a piece with sensors'], ['box', '#8e99a8', 'a piece without sensors'], ['box', '#2fa84f', 'a board'], ['box', '#b23a48', 'the cells'],
+      ['line', '#ff8a1f', 'a cable from the main unit, 8 wires'], ['line', '#ffd61f', 'a plate’s cable to its board'], ['line', '#e0453a', 'the cable to the cells, 10 wires'], ['dot', '#2f7bff', 'a sensor'], ['ring', '#ffffff', 'a connector']];
+    let x = 28, y = o.height - 40;
+    items.filter((it) => !(o.legendSkip || []).includes(it[2])).forEach(([kind, col, text], i) => {
+      if ((kind === 'line' || kind === 'break') && y === o.height - 40) { x = 28; y = o.height - 16; if (kind === 'break') return; }
+      if (kind === 'box') E('rect', { x, y: y - 11, width: 14, height: 14, rx: 2, fill: col, stroke: '#1f2328', 'stroke-width': 0.8 });
+      if (kind === 'line') E('line', { x1: x, y1: y - 4, x2: x + 22, y2: y - 4, stroke: col, 'stroke-width': 4, 'stroke-linecap': 'round' });
+      if (kind === 'dot') E('circle', { cx: x + 7, cy: y - 4, r: 5, fill: col });
+      if (kind === 'ring') E('circle', { cx: x + 7, cy: y - 4, r: 5, fill: col, stroke: '#57606a', 'stroke-width': 1.2 });
+      const t = E('text', { x: x + (kind === 'line' ? 30 : 21), y, class: 'g' }, text);
+      x += (kind === 'line' ? 30 : 21) + t.getBBox().width + 24;
+    });
+  }
+  window.anchors = a;
+} catch (e) { console.log('FAILED ' + e.stack); }
+window.done = true;
+</script>
+</body>
+</html>

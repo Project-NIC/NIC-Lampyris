@@ -1,0 +1,71 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='480' viewBox='0 0 1000 480'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+<marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker>
+</defs>
+<rect width='1000' height='480' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The arena — a switch for sixteen anchors, a cable to everything</text>
+<polyline points='190,240 300,240' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='470,120 590,120' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='760,120 860,120' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='470,240 590,240' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='760,240 860,240' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='470,360 590,360' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='760,360 860,360' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='675,150 675,210' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<polyline points='675,270 675,330' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<rect x='20' y='190' width='170' height='100' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='105' y='218' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Server</text>
+<text x='105' y='236' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Raspberry Pi 5, 8 GB:</text>
+<text x='105' y='254' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>finds the places,</text>
+<text x='105' y='272' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>gives the orders</text>
+<rect x='300' y='90' width='170' height='300' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='385' y='218' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TL-SG1218MP</text>
+<text x='385' y='236' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>switch: 16 ports</text>
+<text x='385' y='254' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>with PoE and one</text>
+<text x='385' y='272' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>for the server</text>
+<rect x='590' y='90' width='170' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='675' y='116' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Anchor 1</text>
+<text x='675' y='134' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX</text>
+<rect x='590' y='210' width='170' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='675' y='236' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Anchor 2</text>
+<text x='675' y='254' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX</text>
+<rect x='590' y='330' width='170' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='675' y='356' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Anchor 5 to 128</text>
+<text x='675' y='374' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>by the arena</text>
+<rect x='860' y='90' width='125' height='300' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='922.5' y='191' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>Tags</text>
+<text x='922.5' y='209' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>helmets,</text>
+<text x='922.5' y='227' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>guns,</text>
+<text x='922.5' y='245' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>explosives,</text>
+<text x='922.5' y='263' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>transmitters,</text>
+<text x='922.5' y='281' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>flags,</text>
+<text x='922.5' y='299' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>towers</text>
+<rect x='209.14' y='219' width='71.72' height='16' fill='#ffffff'/>
+<text x='245' y='231' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>one cable</text>
+<rect x='490.6' y='99' width='78.8' height='16' fill='#ffffff'/>
+<text x='530' y='111' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>cat 6, PoE</text>
+<rect x='795.38' y='99' width='29.24' height='16' fill='#ffffff'/>
+<text x='810' y='111' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='490.6' y='219' width='78.8' height='16' fill='#ffffff'/>
+<text x='530' y='231' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>cat 6, PoE</text>
+<rect x='795.38' y='219' width='29.24' height='16' fill='#ffffff'/>
+<text x='810' y='231' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='490.6' y='339' width='78.8' height='16' fill='#ffffff'/>
+<text x='530' y='351' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>cat 6, PoE</text>
+<rect x='795.38' y='339' width='29.24' height='16' fill='#ffffff'/>
+<text x='810' y='351' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<rect x='617.9' y='172' width='114.2' height='16' fill='#ffffff'/>
+<text x='675' y='184' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB, the clocks</text>
+<rect x='617.9' y='292' width='114.2' height='16' fill='#ffffff'/>
+<text x='675' y='304' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB, the clocks</text>
+<line x1='20' y1='446' x2='54' y2='446' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='450' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>supply</text>
+<line x1='124.47999999999999' y1='446' x2='158.48' y2='446' stroke='#175cd3' stroke-width='2'/>
+<text x='166.48' y='450' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>signals and data</text>
+<line x1='299.76' y1='446' x2='333.76' y2='446' stroke='#067647' stroke-width='2' stroke-dasharray='2 4'/>
+<text x='341.76' y='450' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>radio</text>
+<text x='20' y='426' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Anchor: UWB on the ceiling, its place is known. Tag: UWB on everything else.</text>
+<text x='20' y='470' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The parts and the values: the page beside this picture.</text>
+</svg>

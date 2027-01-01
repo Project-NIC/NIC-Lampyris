@@ -1,0 +1,47 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='440' viewBox='0 0 1000 440'>
+<defs>
+<marker id='power' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#b42318'/></marker>
+<marker id='data' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#175cd3'/></marker>
+<marker id='radio' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#067647'/></marker>
+</defs>
+<rect width='1000' height='440' fill='#ffffff'/>
+<text x='20' y='30' font-size='17' text-anchor='start' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>An anchor — the blocks</text>
+<polyline points='170,150 290,150' fill='none' stroke='#b42318' stroke-width='2' marker-start='url(#power)' marker-end='url(#power)'/>
+<polyline points='490,130 610,130' fill='none' stroke='#175cd3' stroke-width='2' marker-start='url(#data)' marker-end='url(#data)'/>
+<polyline points='490,277.5 610,277.5' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='705,245 705,180' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='800,130 880,130' fill='none' stroke='#067647' stroke-width='2' stroke-dasharray='2 4' marker-start='url(#radio)' marker-end='url(#radio)'/>
+<rect x='20' y='115' width='150' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='95' y='146' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The switch</text>
+<text x='95' y='164' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>one cable to each</text>
+<rect x='290' y='80' width='200' height='230' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='390' y='182' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>ESP32-POE-IND</text>
+<text x='390' y='200' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Olimex, ESP32:</text>
+<text x='390' y='218' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>Ethernet to UWB</text>
+<rect x='610' y='80' width='190' height='100' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='705' y='126' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>ISP3080-UX</text>
+<text x='705' y='144' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>UWB, nRF52833</text>
+<rect x='610' y='245' width='190' height='65' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='705' y='273.5' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS7A2033</text>
+<text x='705' y='291.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>LDO, 3.3 V</text>
+<rect x='880' y='80' width='110' height='100' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='935' y='117' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>The tags</text>
+<text x='935' y='135' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>and the other</text>
+<text x='935' y='153' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>anchors</text>
+<rect x='190.6' y='129' width='78.8' height='16' fill='#ffffff'/>
+<text x='230' y='141' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>cat 6, PoE</text>
+<rect x='524.76' y='109' width='50.48' height='16' fill='#ffffff'/>
+<text x='550' y='121' font-size='12' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>TX, RX</text>
+<rect x='531.84' y='256.5' width='36.32' height='16' fill='#ffffff'/>
+<text x='550' y='268.5' font-size='12' text-anchor='middle' font-weight='normal' fill='#b42318' font-family='DejaVu Sans, Arial, sans-serif'>+5 V</text>
+<rect x='825.38' y='109' width='29.24' height='16' fill='#ffffff'/>
+<text x='840' y='121' font-size='12' text-anchor='middle' font-weight='normal' fill='#067647' font-family='DejaVu Sans, Arial, sans-serif'>UWB</text>
+<line x1='20' y1='406' x2='54' y2='406' stroke='#b42318' stroke-width='2'/>
+<text x='62' y='410' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>supply</text>
+<line x1='124.47999999999999' y1='406' x2='158.48' y2='406' stroke='#175cd3' stroke-width='2'/>
+<text x='166.48' y='410' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>signals and data</text>
+<line x1='299.76' y1='406' x2='333.76' y2='406' stroke='#067647' stroke-width='2' stroke-dasharray='2 4'/>
+<text x='341.76' y='410' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>radio</text>
+<text x='20' y='386' font-size='12' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The UWB board is the helmet's one without its two sensors. The nRF52833 also watches the band of the wrists.</text>
+<text x='20' y='430' font-size='10' text-anchor='start' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>The parts and the values: the page beside this picture.</text>
+</svg>
