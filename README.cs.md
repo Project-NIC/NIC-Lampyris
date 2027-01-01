@@ -108,7 +108,7 @@ zajímají. Na všechno jeden mail nebo jeden formulář. Návrh kvůli tomu nik
 | **[Věž](tower/README.cs.md)** | hledá hráče radarem, otáčí se a střílí; kroužek kolem ní je na to, aby se dala sestřelit |
 | **[Aréna](arena/README.cs.md)** | 5 až 128 Anchorů na stropě, jejich switch a malý server; venku bez kabelů |
 
-**Kolik stojí součástky** bez desek, krabiček a světla: celý oblek asi 3 850 Kč, zbraň 870, granát
+**Kolik stojí součástky** bez desek, krabiček a světla: celý oblek asi 3 860 Kč, zbraň 870, granát
 nebo mina 1 450, vlajka 890, věž 13 000 ([víc](PARTS.cs.md#kolik-to-stojí)).
 
 ## Co z toho postavit

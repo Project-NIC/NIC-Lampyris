@@ -46,7 +46,7 @@ jen dráty.
 | Vishay VBPW34FAS | C413453 | fotodioda PIN ve zbrani, když svítí oblek: 7,5 mm² s filtrem přímo v sobě, 780 až 1 050 nm; nejcitlivější je na 940 nm | [list](https://www.vishay.com/docs/81127/vbpw34fa.pdf), Rev. 1.3, strana 1 a obr. 6 |
 | TI OPA2365 | – | její zesilovač, dva v jednom pouzdře | [list](https://www.ti.com/lit/ds/symlink/opa365.pdf), Rev. G |
 | infrared strip of 940 nm, 2835, 8 mm wide, for 12 V: 120 LEDs a metre with 330 Ω, or 240 with 470 Ω | – | na hrany plátů, když svítí oblek: tři role po 5 m na střední oblek, 30 nebo 51 USD za jednu; [co mluví pro který](suit/README.cs.md#zbroj) a co pro pásek na míru s XL-2835IR-T202, C5221243 | [120](https://www.superlightingled.com/850nm-security-near-infrared-flood-light-strip-600led-2835-ir-tape-p-7088.html), v nadpisu má 850 nm, 940 se tam vybere; [240](https://www.superlightingled.com/high-ir-emittance-smd2835-940nm-ir-led-strip-light-p-7253.html) |
-| UCC27517DBVR | C99395 | budí tranzistor těchhle pásků, jeden na část těla; k němu druhý TPS62933 a jeden AO3400A | [stránka](https://jlcpcb.com/partdetail/C99395) |
+| UCC27517DBVR | C99395 | budič každého AO3400A: pásky obleku, který svítí, jeden na část těla, k němu druhý TPS62933; výbušniny, zbraň, která svítí, hlaveň věže; kód jde na IN+, IN− na zem, 1 µF u napájení | [stránka](https://jlcpcb.com/partdetail/C99395) |
 
 **TSDP34156 se čte na [9 520 Bd](PRINCIPLE.cs.md#kód-ve-světle),** a to se musí vyzkoušet. Bit
 má 6 period nosné, nejmíň, co čidlo snese; výrobce ho tak [uvádí pro 9 600 Bd](sheets/README.cs.md).
@@ -146,7 +146,7 @@ a bez světla obleku, zbraní a věže ([`calc/price.py`](calc/price.py)):
 
 | věc | Kč |
 |---|---|
-| celý oblek: hlavní jednotka 990, opasek 350, hlava 660, hruď a záda po 240, obě ruce 870, obě nohy 500 | 3 850 |
+| celý oblek: hlavní jednotka 990, opasek 350, hlava 670, hruď a záda po 240, obě ruce 870, obě nohy 500 | 3 860 |
 | zbraň | 870 |
 | granát, mina nebo nálož | 1 420 až 1 500 |
 | odpalovač | 860 |

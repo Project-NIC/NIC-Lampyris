@@ -29,8 +29,8 @@ vidět není.*
 | [ruka](arm/README.cs.md), levá a pravá | deska části těla s rádiem na krátkou vzdálenost, motorek | vidí, nebo svítí, drží zbraň a řekne výbušninám, čí ruka je u nich |
 | [noha](leg/README.cs.md), levá a pravá | deska části těla, motorek | vidí, nebo svítí |
 
-**Je [modulární](../README.cs.md#co-z-toho-postavit):** jen hruď a záda, jak to mají dnešní laser game,
-nebo celý člověk. Co nikdo nechce, to se nezapojí.
+**Je [modulární](../README.cs.md#co-z-toho-postavit):** jen hruď a záda, jak to mají dnešní laser
+game, nebo celý člověk. Co nikdo nechce, to se nezapojí.
 
 **Všechny obleky mají stejné zapojení,** ať se postaví částí kolik chce: každá část je jedna linka,
 a co chybí, po tom zůstane v hlavní jednotce prázdný konektor.
@@ -229,6 +229,9 @@ Stejná deska je na každé části; co některá část nemá, to zůstane voln
 - **27 čidel je na dvou portech,** takže na všechna stačí dvě čtení; když jich je víc, čte se i
   třetí port. V jakém pořadí na nich visí, je jedno, program si je srovná. 32 čidel zabere 3 až 27 %
   procesoru a 34 KB ([`calc/wires.py`](../calc/wires.py)).
+- **Na všech jsou zapnuté vnitřní odpory procesoru nahoru,** takže nezapojený plát nebo utržený drát
+  dá 1, tedy tmu, a oblek si ho nevšimne. Stejně je to s čidly [kroužku
+  věže](../tower/README.cs.md#kroužek-na-sestřelení).
 - **PB13 a PB14 zůstávají bez čidel:** jsou to vývody čipu pro USB-C. PB9 a PB11 na tomhle pouzdru
   nejsou.
 - **PC13 až PC15** jsou jako výstupy slabé (poznámka 2 v listu), jako vstupy stačí. Krystal na

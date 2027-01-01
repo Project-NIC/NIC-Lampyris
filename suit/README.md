@@ -30,8 +30,8 @@ it is dark.*
 | [arm](arm/README.md), left and right | the board of a part with the short-range radio, a motor | sees or shines, holds the gun, tells the explosives whose hand is by them |
 | [leg](leg/README.md), left and right | the board of a part, a motor | sees or shines |
 
-**It is [modular](../README.md#what-to-build-of-it):** only the chest and the back, as the laser games of
-today have it, or the whole man. What is not wanted, is not plugged in.
+**It is [modular](../README.md#what-to-build-of-it):** only the chest and the back, as the laser
+games of today have it, or the whole man. What is not wanted, is not plugged in.
 
 **All the suits have one circuit,** however many parts are built: each part is one link, and what is
 not there, leaves its connector of the main unit empty.
@@ -232,6 +232,9 @@ LQFP64). The same board is on every part; what a part has not, stays free.
 - **27 sensors are on two ports,** so two looks take them all; with more of them a third port is
   looked at too. In which order they hang there, does not matter, the program puts them straight. 32
   take 3 to 27 % of the processor and 34 KB ([`calc/wires.py`](../calc/wires.py)).
+- **The processor's own pull-ups are on at all of them,** so a plate that is not plugged in, or a
+  torn wire, gives 1, that is the dark, and the suit takes no notice of it. So it is with the
+  sensors of the [tower's ring](../tower/README.md#the-target-ring) too.
 - **PB13 and PB14 stay free of them:** they are the chip's USB-C pins. PB9 and PB11 are not on this
   package.
 - **PC13 to PC15** are weak as outputs (its note 2), as inputs they do. So there is no crystal of 32

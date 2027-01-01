@@ -190,7 +190,8 @@ slouží oběma hrám: co hra nepoužívá, to se neosadí.
   zářič asi 1 mm, chce to ohnisko asi 150 mm (spočítáno zhruba, nezměřeno).
 - **Řídí ji procesor hlavy** svými časovači a vystřelí, jen [když smí](#kdy-střílí).
 - **Světlo má 940 nm,** nejběžnější infračervené.
-- **Vysílač jsou LED na desce, které spíná MOSFET,** jejich proud drží zdroj proudu. Přijímač a
+- **Vysílač jsou LED na desce, které spíná AO3400A s budičem UCC27517,** jako ve zbraních a
+  výbušninách, jejich proud drží zdroj proudu. Přijímač a
   vysílač se musí shodnout na vlnové délce, nosné, rychlosti a kódu.
 - **Nosná 57,1 kHz a 9 520 Bd,** šest period nosné na bit (spočítáno). Hotový přijímač Vishay
   TSDP34156 bere shluky nejméně 6 period a mezery nejméně 6 ([údaje](../sheets/README.cs.md)).

@@ -133,12 +133,13 @@ každého článku, proud, zkrat a teplotu, vyrovnává články a ví, jak jsou
   jehož kabel je plný.
 - **Věž, které se zaseklo servo,** [se nevypne](tower/README.cs.md#když-se-servo-zasekne): vypnutá jsou
   jen její serva a hlaveň, zbytek běží dál a čeká na rozkaz.
-- **Zbraň vydrží spát asi dva roky** na svých 2 Ah (spočítáno v [`calc/asleep.py`](calc/asleep.py),
-  bez toho, co články ztratí samy). Tlačítko je na delší uložení.
-- **Výbušnina vydrží méně než půl roku,** pokud si AL8843 z
+- **Zbraň vydrží spát asi osm měsíců** na svých 2 Ah, když svítí, protože budič její LED bere pořád
+  0,2 mA, a rok a půl, když čte (spočítáno v [`calc/asleep.py`](calc/asleep.py), bez toho, co články
+  ztratí samy). Tlačítko je na delší uložení.
+- **Výbušnina vydrží asi čtyři měsíce,** pokud si AL8843 z
   [bílého záblesku](explosives/README.cs.md#bílý-záblesk) bere svých 350 µA pořád. Jeho list
-  neříká, kolik bere s vývodem CTRL na zemi, takže se to nejdřív změří. Odpalovač záblesk nemá
-  a vydrží jako zbraň.
+  neříká, kolik bere s vývodem CTRL na zemi, takže se to nejdřív změří. Odpalovač nemá záblesk
+  ani budič a vydrží dva roky.
 - **Na kabelu** se probudí všechno, zapnuté i vypnuté: nabíječka napájí procesor, i když jsou články
   odpojené, a procesor si je sám připojí (0x23A7, 5.6.3). Věc, která spí, probudí
   [5,0 V](#měniče), které přijde s kabelem.
@@ -158,7 +159,7 @@ nastaví, jak chce: při 0 se zbraň nebo výbušnina místo usnutí rovnou vypn
 | zbraň | usnutí | nikdy |
 | oblek, věž | chvíle, kdy naposledy slyšely Anchor | není rozhodnuto |
 
-- **Výbušnina zapomenutá v krabici se nevybije:** 12 hodin spánku vezme jejím článkům asi 0,3 %,
+- **Výbušnina zapomenutá v krabici se nevybije:** 12 hodin spánku vezme jejím článkům asi 0,4 %,
   vypnutá vydrží ležet přes čtyři roky ([`calc/asleep.py`](calc/asleep.py)).
 - **Před hrou se zapne tlačítkem** a [přihlásí se](explosives/README.cs.md#jak-se-odjistí). Když na to
   někdo zapomene a vytáhne kolík, červená LED nebliká: není odjištěná.

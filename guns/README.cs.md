@@ -130,7 +130,9 @@ dva rychlé dráty z procesoru zbraně.
 | ![Hlava, která svítí](head-shines.cs.svg) | ![Hlava, která čte](head-reads.cs.svg) |
 
 **Hlava, která svítí, nemá procesor.** Kód 11011 vytvoří přímo procesor zbraně a pošle ho v okénku
-svého hráče, na jednu ránu ve dvou cyklech za sebou. Jeden rychlý drát bliká LED přes AO3400A; po
+svého hráče, na jednu ránu ve dvou cyklech za sebou. Jeden rychlý drát bliká LED přes budič
+UCC27517 a tranzistor AO3400A, jako všude ve hře; než naběhne program, budič [drží tmu
+sám](https://www.ti.com/lit/ds/symlink/ucc27517.pdf). Po
 I2C nastavuje MCP4017 napětí jejího TPS62933, a tím i to, jak silně svítí. Takt PPS nepotřebuje,
 protože procesor, který svítí, má čas sám.
 

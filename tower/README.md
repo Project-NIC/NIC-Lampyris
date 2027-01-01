@@ -197,7 +197,8 @@ the tower's head serves either game: what the game does not use, is not fitted.
   measured).
 - **The head's processor drives it** on its timers, and fires only [when it may](#when-it-shoots).
 - **The light is of 940 nm,** the most common infrared.
-- **The sender is LEDs on the board, switched by a MOSFET,** their current set by a current source.
+- **The sender is LEDs on the board, switched by AO3400A with its driver UCC27517,** as in the guns
+  and the explosives, their current set by a current source.
   The receiver and the sender must agree in the wavelength, the carrier, the speed and the code.
 - **A carrier of 57.1 kHz and 9520 Bd,** six periods of the carrier a bit (calculated). Vishay's
   ready receiver TSDP34156 takes bursts of 6 periods at least and gaps of 6 at least ([the

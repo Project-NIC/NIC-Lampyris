@@ -131,7 +131,9 @@ it: the battery's voltage, the I2C with 3.3 V and two fast wires from the gun's 
 
 **The head that shines has no processor.** The gun's own shapes the code, 11011, and sends it in the
 window of its player, in two turns one after the other for a shot. One fast wire blinks the LED
-through AO3400A; by the I2C MCP4017 sets the voltage of its TPS62933, and so how strongly it shines.
+through the driver UCC27517 and the transistor AO3400A, as everywhere in the game; until the program
+runs, the driver [holds it dark by itself](https://www.ti.com/lit/ds/symlink/ucc27517.pdf). By
+the I2C MCP4017 sets the voltage of its TPS62933, and so how strongly it shines.
 It needs no PPS, for the processor that shines has the time itself.
 
 **The head that reads has a processor of its own,** STM32H523CCU6, which does nothing but look for

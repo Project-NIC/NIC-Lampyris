@@ -19,10 +19,11 @@ EXPLOSIVE = {  # uA, beside what a gun takes
     "their resistors of 1 MOhm, the magnets in place": 2 * 3.3,
     "LTR-329ALS-01 in standby (its electrical table)": 5,
     "TPS62933 of the infrared LEDs (8.5)": 12,
+    "UCC27517 of their transistor, still, at 12 V (figure 7)": 220,
     "AL8843, if it takes with CTRL at ground what it takes with CTRL free": 350,
 }
 HEADS = {  # uA, what the head of a gun adds
-    "a head that shines: its TPS62933 (8.5), which nobody switches off": 12,
+    "a head that shines: its TPS62933 (8.5) and UCC27517 (figure 7, at 12 V), which nobody switches off": 12 + 220,
     "a head that reads and sleeps: its TPS62933, its processor in Stop (a guess), its regulators off": 12 + 30,
     "a head that reads and does not sleep: OPA2365 alone, both halves (SBOS365)": 2 * 4600,
 }

@@ -70,7 +70,8 @@ S tmavým bitem na každé straně je to sedm bitů a každý má svých sedm bi
   měly být: čidlo vydá každou hranu [o trochu dřív nebo později](sheets/README.cs.md) a záblesky
   prodlouží, ale čas mezi dvěma začátky se skoro nemění. V každém okénku čeká na první záblesk, na
   mezeru, na druhý záblesk a na jeho konec. Hrana, kterou v tu chvíli nemůže mít žádný kód, je jen
-  cuknutí na drátu. Čidlo dává ve světle 0 a ve tmě 1; program to otočí zpátky.
+  cuknutí na drátu. Čidlo dává ve světle 0 a ve tmě 1; program to otočí zpátky, všechna čidla jednou
+  instrukcí a bez hradel. Kde se svítí, tam se neotáčí nic: 1 rozsvítí.
 - **Nikdy nepřestane číst, protože nikdo neví, kdo vystřelí.** Počítá všechna čidla naráz, obvykle
   27 a nejvýš 32, a projde každé okénko, ať v něm něco svítí, nebo ne. S 27 čidly na ruce to vezme
   2 % procesoru, když nikdo nesvítí, 4 % při osmi střelcích naráz a 22 %, když na všechna čidla

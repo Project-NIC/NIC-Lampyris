@@ -26,6 +26,7 @@
 | TPS62933 | C3200405 | 1 | napětí infračervených LED |
 | MCP4017 | C48820138 | 1 | nastavuje to napětí: jak silně svítí |
 | AO3400A | C20917 | 1 | bliká jimi kód |
+| UCC27517DBVR | C99395 | 1 | budí ten tranzistor, k němu 1 µF; než naběhne program, drží ho vypnutý |
 | bílá LED 2835, 5000 K | C210317 | 32 | [bílý záblesk](../README.cs.md#bílý-záblesk) |
 | odpor 10 Ω | – | 32 | u každé bílé LED jeden |
 | AL8843SP-13 | C507866 | 1 | drží proud záblesku |

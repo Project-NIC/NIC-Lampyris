@@ -48,6 +48,7 @@ inputs it minds and what it does.
 | TPS62933 | the voltage of the infrared LEDs | 1 | 1 | 1 | 1 | – |
 | MCP4017 | sets that voltage: how strongly they shine | 1 | 1 | 1 | 1 | – |
 | AO3400A | blinks them the code | 1 | 1 | 1 | 1 | – |
+| UCC27517DBVR | drives that transistor, with 1 µF; holds it off until the program runs | 1 | 1 | 1 | 1 | – |
 | white LED 2835, 5000 K | [the white flash](#the-white-flash) | 32 | 32 | 32 | 32 | – |
 | resistor 10 Ω | one at every white LED | 32 | 32 | 32 | 32 | – |
 | AL8843SP-13 | holds the current of the flash | 1 | 1 | 1 | 1 | – |
@@ -108,9 +109,9 @@ never reads, so it has one circuit for both.
 - **In the grenade, the pressure mine and the charge they look all round. In the [tripwire
   mine](tripwire-mine/README.md) all look to the front:** it is the directional one, and the same
   light in one direction reaches twice as far, every blast up to 15 m.
-- **A TPS62933 feeds them, an MCP4017 sets its voltage,** and so how strongly they shine. An AO3400A
-  blinks them the [code of a device](../PRINCIPLE.md#the-code-in-the-light), 11101, in the window of
-  this one.
+- **A TPS62933 feeds them, an MCP4017 sets its voltage,** and so how strongly they shine. An AO3400A,
+  driven by UCC27517, blinks them the [code of a
+  device](../PRINCIPLE.md#the-code-in-the-light), 11101, in the window of this one.
 - **The suit sees them by the sensors in its [plates](../suit/README.md#the-armour),** which it has
   whoever shines. Up to 8 m it catches every blast that goes all round, from any side: at 5 m by six
   of its seven parts, at 8 by five; in front it sees one from some 11 m. That is for a usual piece
@@ -227,7 +228,7 @@ The [same as in the guns](../guns/README.md#the-processors-pins), but for these:
 | 80 | P0.02 | Hall sensor 2: the second pin or the cord |
 | 82 | P0.03 | the wire for switches: the lever, the foot or the firing button |
 | 84, 86 | P0.11, P0.07 | the beeper |
-| 61 | P0.22 | the blast: the code, to AO3400A |
+| 61 | P0.22 | the blast: the code, to UCC27517 |
 | 67, 69 | P0.14, P0.28 | free, there is no head |
 
 **Fifteen of the 21 are taken,** the same in all five and in the flag; the pin of a part that is

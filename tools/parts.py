@@ -167,6 +167,7 @@ BLAST = [  # the infrared light that hits, the same whoever shines in the game
     ("TPS62933", "TPS62933", "1", "the voltage of the infrared LEDs"),
     ("MCP4017", "MCP4017", "1", "sets that voltage: how strongly they shine"),
     ("AO3400A", "AO3400A", "1", "blinks them the code"),
+    ("UCC27517DBVR", "UCC27517DBVR", "1", "drives that transistor, with 1 µF; holds it off until the program runs"),
 ]
 
 

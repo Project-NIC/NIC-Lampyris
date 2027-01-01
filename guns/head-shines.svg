@@ -21,9 +21,13 @@
 <text x='360' y='282' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>TPS62933</text>
 <text x='360' y='303.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>buck, the voltage</text>
 <text x='360' y='325' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>of the LED</text>
-<rect x='24' y='500' width='200' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
-<text x='124' y='532.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>AO3400A</text>
-<text x='124' y='554' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>switches the flashes</text>
+<rect x='24' y='430' width='200' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='124' y='462.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>AO3400A</text>
+<text x='124' y='484' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>switches the flashes</text>
+<rect x='24' y='580' width='200' height='92' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
+<text x='124' y='612' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>UCC27517</text>
+<text x='124' y='633.5' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>drives the transistor,</text>
+<text x='124' y='655' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>fed by the battery</text>
 <rect x='260' y='500' width='200' height='72' rx='10' fill='#fff4d6' stroke='#1f2328' stroke-width='2'/>
 <text x='360' y='532.5' font-size='19' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>MCP4017</text>
 <text x='360' y='554' font-size='16' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>sets the strength</text>
@@ -33,9 +37,10 @@
 <polyline points='124.0,250 124.0,164' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
 <polyline points='460,128 690,128' fill='none' stroke='#6941c6' stroke-width='3' stroke-dasharray='7 5' marker-end='url(#light)'/>
 <polyline points='260,296.0 224,296.0' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
-<polyline points='124.0,342 124.0,500' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
+<polyline points='124.0,342 124.0,430' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
 <polyline points='360.0,500 360.0,342' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
-<polyline points='124,760 124,572' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='124.0,580 124.0,502' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
+<polyline points='124,760 124,672' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
 <polyline points='360,760 360,572' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
 <polyline points='556,572 556,690 440,690 440,760' fill='none' stroke='#175cd3' stroke-width='3' marker-end='url(#data)'/>
 <polyline points='696,806 709,806 709,296 460,296' fill='none' stroke='#b42318' stroke-width='3' marker-end='url(#power)'/>
@@ -47,8 +52,8 @@
 <text x='575' y='133' font-size='16' text-anchor='middle' font-weight='normal' fill='#6941c6' font-family='DejaVu Sans, Arial, sans-serif'>to the suit</text>
 <rect x='336' y='412' width='48' height='19' fill='#ffffff'/>
 <text x='360' y='426' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>sets</text>
-<rect x='61' y='657' width='125' height='19' fill='#ffffff'/>
-<text x='124' y='671' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>code, 57 kHz</text>
+<rect x='61' y='707' width='125' height='19' fill='#ffffff'/>
+<text x='124' y='721' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>code, 57 kHz</text>
 <rect x='341' y='657' width='39' height='19' fill='#ffffff'/>
 <text x='360' y='671' font-size='16' text-anchor='middle' font-weight='normal' fill='#175cd3' font-family='DejaVu Sans, Arial, sans-serif'>I2C</text>
 </svg>

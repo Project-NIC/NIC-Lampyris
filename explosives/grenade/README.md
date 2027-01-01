@@ -28,6 +28,7 @@
 | TPS62933 | C3200405 | 1 | the voltage of the infrared LEDs |
 | MCP4017 | C48820138 | 1 | sets that voltage: how strongly they shine |
 | AO3400A | C20917 | 1 | blinks them the code |
+| UCC27517DBVR | C99395 | 1 | drives that transistor, with 1 µF; holds it off until the program runs |
 | white LED 2835, 5000 K | C210317 | 32 | [the white flash](../README.md#the-white-flash) |
 | resistor 10 Ω | – | 32 | one at every white LED |
 | AL8843SP-13 | C507866 | 1 | holds the current of the flash |

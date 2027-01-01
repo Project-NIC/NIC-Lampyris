@@ -75,7 +75,8 @@ everybody has seven bits of his own sixteen times a second.
   or later](sheets/README.md) and its flashes longer, but the time between two beginnings hardly
   changes. In every window it waits for the first flash, for the gap, the second flash and its end.
   An edge that no code can have at that time is a jerk of the wire. The sensor gives 0 in the light
-  and 1 in the dark; the program turns it back.
+  and 1 in the dark; the program turns it back, all the sensors by one instruction and without a
+  gate. Where something shines, nothing is turned: 1 lights it.
 - **It never stops reading, for nobody knows who will shoot.** It reckons all the sensors at once,
   27 as a rule and 32 at the most, and goes through every window whether something shines there or
   not. With the 27 sensors of an arm it takes 2 % of the processor while nobody shines, 4 with eight

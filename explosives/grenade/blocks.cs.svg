@@ -41,10 +41,11 @@
 <polyline points='885,675 885,500' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
 <polyline points='912.5,440 912.5,385' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
 <polyline points='1075,260 1075,325' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
+<polyline points='1075,385 1075,417' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
 <polyline points='1255,260 1255,325' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
 <polyline points='1255,385 1255,490' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
 <polyline points='1180,542.5 1150,542.5' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
-<polyline points='1075,490 1075,385' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
+<polyline points='1075,490 1075,459' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
 <polyline points='1255,675 1255,595' fill='none' stroke='#b42318' stroke-width='2' marker-end='url(#power)'/>
 <polyline points='1415,260 1415,325' fill='none' stroke='#175cd3' stroke-width='2' marker-end='url(#data)'/>
 <rect x='30' y='190' width='1440' height='70' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
@@ -130,8 +131,12 @@
 <text x='912.5' y='360' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>32, jeden záblesk</text>
 <text x='912.5' y='378' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>0,1 s</text>
 <rect x='1000' y='325' width='150' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
-<text x='1075' y='351' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>AO3400A</text>
-<text x='1075' y='369' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>spíná kód</text>
+<text x='1075' y='342' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>UCC27517</text>
+<text x='1075' y='360' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>budí AO3400A,</text>
+<text x='1075' y='378' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>napájí ho baterka</text>
+<rect x='1000' y='417' width='150' height='42' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
+<text x='1075' y='434' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>AO3400A</text>
+<text x='1075' y='452' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>spíná kód</text>
 <rect x='1180' y='325' width='150' height='60' rx='8' fill='#f6f8fa' stroke='#1f2328' stroke-width='1.4'/>
 <text x='1255' y='351' font-size='14' text-anchor='middle' font-weight='bold' fill='#1f2328' font-family='DejaVu Sans, Arial, sans-serif'>MCP4017</text>
 <text x='1255' y='369' font-size='12' text-anchor='middle' font-weight='normal' fill='#57606a' font-family='DejaVu Sans, Arial, sans-serif'>jak silně</text>

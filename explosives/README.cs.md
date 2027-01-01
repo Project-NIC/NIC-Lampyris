@@ -48,6 +48,7 @@ dělat.
 | TPS62933 | napětí infračervených LED | 1 | 1 | 1 | 1 | – |
 | MCP4017 | nastavuje to napětí: jak silně svítí | 1 | 1 | 1 | 1 | – |
 | AO3400A | bliká jimi kód | 1 | 1 | 1 | 1 | – |
+| UCC27517DBVR | budí ten tranzistor, k němu 1 µF; než naběhne program, drží ho vypnutý | 1 | 1 | 1 | 1 | – |
 | bílá LED 2835, 5000 K | [bílý záblesk](#bílý-záblesk) | 32 | 32 | 32 | 32 | – |
 | odpor 10 Ω | u každé bílé LED jeden | 32 | 32 | 32 | 32 | – |
 | AL8843SP-13 | drží proud záblesku | 1 | 1 | 1 | 1 | – |
@@ -107,8 +108,9 @@ nikdy nečte, takže má na obojí jedno zapojení.
 - **V granátu, nášlapné mině a náloži koukají dokola. V [mině s
   lankem](tripwire-mine/README.cs.md) koukají všechny dopředu:** ta je směrová a stejné světlo jedním
   směrem dosáhne dvakrát dál, každý výbuch až na 15 m.
-- **Napájí je TPS62933 a jeho napětí nastavuje MCP4017,** tedy i to, jak silně svítí. AO3400A jimi
-  bliká [kód zařízení](../PRINCIPLE.cs.md#kód-ve-světle), 11101, v okénku téhle výbušniny.
+- **Napájí je TPS62933 a jeho napětí nastavuje MCP4017,** tedy i to, jak silně svítí. AO3400A,
+  který budí UCC27517, jimi bliká [kód zařízení](../PRINCIPLE.cs.md#kód-ve-světle), 11101, v okénku
+  téhle výbušniny.
 - **Oblek je vidí čidly ve svých [plátech](../suit/README.cs.md#zbroj),** a ta má, ať svítí
   kdokoli. Do 8 m chytí každý výbuch, který jde dokola, z kterékoli strany: na 5 m šesti ze svých
   sedmi částí, na 8 pěti; zepředu ho vidí asi z 11 m. To platí pro běžný kus LED, s nejslabší třídou
@@ -220,7 +222,7 @@ magnet, takže neruší Hallova čidla, a nemá ani oscilátor: tón 4 kHz děl�
 | 80 | P0.02 | Hallovo čidlo 2: druhý kolík nebo lanko |
 | 82 | P0.03 | drát pro spínače: páka, noha nebo odpalovací tlačítko |
 | 84, 86 | P0.11, P0.07 | pípák |
-| 61 | P0.22 | výbuch: kód, k AO3400A |
+| 61 | P0.22 | výbuch: kód, k UCC27517 |
 | 67, 69 | P0.14, P0.28 | volné, hlava tu není |
 
 **Patnáct z 21 je obsazených,** stejně ve všech pěti i ve vlajce; vývod součástky, která není

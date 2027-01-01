@@ -115,7 +115,7 @@ to read the design for it.
 | **[The tower](tower/README.md)** | finds the players by radar, turns and shoots; the ring round it is there so that it can be shot down |
 | **[The arena](arena/README.md)** | 5 to 128 anchors on the ceiling, their switch and a small server; outdoors without cables |
 
-**What the parts cost,** without the boards, the cases and the light: the whole suit about 3 850
+**What the parts cost,** without the boards, the cases and the light: the whole suit about 3 860
 CZK, a gun 870, a grenade or a mine 1 450, a flag 890, the tower 13 000
 ([more](PARTS.md#what-it-costs)).
 

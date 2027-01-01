@@ -239,6 +239,8 @@ CS = {
     "or none": "nebo žádná",
     "the beeper": "pípák",
     "blinks the code": "spíná kód",
+    "drives AO3400A,": "budí AO3400A,",
+    "fed by the battery": "napájí ho baterka",
     "how strongly": "jak silně",
     "infrared, 940 nm:": "infračervené, 940 nm:",
     "the blast,": "výbuch,",

@@ -138,13 +138,14 @@ are.
   button. So the suit needs no second button and no more wires from the belt, whose cable is full.
 - **A tower whose servo has jammed** [does not go off](tower/README.md#when-a-servo-jams): only its
   servos and its barrel are off, the rest runs on and waits for an order.
-- **A gun lies asleep some two years** on its 2 Ah (calculated by
+- **A gun lies asleep some eight months** on its 2 Ah if it shines, for the driver of its LED takes
+  0.2 mA all the time, and a year and a half if it reads (calculated by
   [`calc/asleep.py`](calc/asleep.py), without what the cells lose by themselves). The button is for
   putting it away for longer.
-- **An explosive less than six months,** if AL8843 of the [white
+- **An explosive some four months,** if AL8843 of the [white
   flash](explosives/README.md#the-white-flash) takes its 350 µA all the time. Its sheet does not say
-  what it takes with its pin CTRL at ground, so it is measured first. The hand transmitter has no
-  flash and lies as long as a gun.
+  what it takes with its pin CTRL at ground, so it is measured first. The hand transmitter has
+  neither a flash nor a driver and lies two years.
 - **On the cable** everything wakes, on or off: the charger feeds the processor even when the cells
   are parted, and the processor joins them itself (0x23A7, 5.6.3). A thing that sleeps is woken by
   the [5.0 V](#the-converters), which come with the cable.
@@ -164,7 +165,7 @@ the ceiling has not taken in** has another register, in minutes.
 | gun | when it fell asleep | never |
 | suit, tower | when it last heard an anchor | not decided |
 
-- **An explosive forgotten in a box does not run down:** 12 hours asleep take some 0.3 % of its
+- **An explosive forgotten in a box does not run down:** 12 hours asleep take some 0.4 % of its
   cells, off it lies over four years ([`calc/asleep.py`](calc/asleep.py)).
 - **Before a game it is switched on by its button** and [signs
   in](explosives/README.md#how-it-is-armed). When somebody forgets and pulls the pin, the red

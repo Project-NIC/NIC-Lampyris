@@ -438,11 +438,13 @@ def gun(name, first, second):
 def blast(d, x, lit, way=""):
     """The infrared light that hits, the same whoever shines. `lit`: whether it is fitted; `way`: where it looks."""
     no = "not fitted here"
-    d.box("code", x, 325, 150, 60, "AO3400A", "blinks the code" if lit else no)
+    d.box("drive", x, 325, 150, 60, "UCC27517", *(("drives AO3400A,", "fed by the battery") if lit else (no,)))
+    d.box("code", x, 417, 150, 42, "AO3400A", "blinks the code" if lit else no)
     d.box("pot", x + 180, 325, 150, 60, "MCP4017", "how strongly" if lit else no)
     d.box("ir", x, 490, 150, 105, "33 × SFH 4240", *(("infrared, 940 nm:", "the blast,", way or "all round") if lit else (no,)), mark=bool(way))
     d.box("v6", x + 180, 490, 150, 105, "TPS62933", *(("buck, the voltage", "of the infrared") if lit else (no,)))
-    d.link("cpu", "code", "data", "11101")
+    d.link("cpu", "drive", "data", "11101")
+    d.link("drive", "code", "data")
     d.link("cpu", "pot", "data", "I2C")
     d.link("pot", "v6", "data", "sets")
     d.link("v6", "ir", "power")

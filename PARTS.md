@@ -46,7 +46,7 @@ wires are soldered to it.
 | Vishay VBPW34FAS | C413453 | the PIN photodiode of a gun, if the suit shines: 7.5 mm² with a filter in itself, 780 to 1050 nm; at 940 nm it gives its best | [sheet](https://www.vishay.com/docs/81127/vbpw34fa.pdf), Rev. 1.3, page 1 and Fig. 6 |
 | TI OPA2365 | – | its amplifier, two in one case | [sheet](https://www.ti.com/lit/ds/symlink/opa365.pdf), Rev. G |
 | infrared strip of 940 nm, 2835, 8 mm wide, for 12 V: 120 LEDs a metre with 330 Ω, or 240 with 470 Ω | – | on the edges of the plates, if the suit shines: three rolls of 5 m on a middling suit, 30 or 51 USD each; [what speaks for which](suit/README.md#the-armour), and for one made to measure with XL-2835IR-T202, C5221243 | [120](https://www.superlightingled.com/850nm-security-near-infrared-flood-light-strip-600led-2835-ir-tape-p-7088.html), headed 850 nm, 940 is chosen there; [240](https://www.superlightingled.com/high-ir-emittance-smd2835-940nm-ir-led-strip-light-p-7253.html) |
-| UCC27517DBVR | C99395 | drives the transistor of these strips, one on a part; with it a second TPS62933 and an AO3400A | [page](https://jlcpcb.com/partdetail/C99395) |
+| UCC27517DBVR | C99395 | the driver of every AO3400A: the strips of a suit that shines, one on a part, with a second TPS62933; the explosives, a gun that shines, the barrel of the tower; the code goes to IN+, IN− to the ground, 1 µF at its supply | [page](https://jlcpcb.com/partdetail/C99395) |
 
 **TSDP34156 is read at [9520 Bd](PRINCIPLE.md#the-code-in-the-light),** which is to be tried. A bit
 has 6 periods of the carrier, the least that the sensor bears; its maker [lists it for 9600
@@ -147,7 +147,7 @@ cables, the cases and the light of the suit, the guns and the tower
 
 | thing | CZK |
 |---|---|
-| the whole suit: main unit 990, belt 350, head 660, chest and back 240 each, two arms 870, two legs 500 | 3 850 |
+| the whole suit: main unit 990, belt 350, head 670, chest and back 240 each, two arms 870, two legs 500 | 3 860 |
 | a gun | 870 |
 | a grenade, a mine or a charge | 1 420 to 1 500 |
 | the hand transmitter | 860 |
