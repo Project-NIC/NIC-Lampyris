@@ -8,7 +8,8 @@
 
 [English](README.md) · **Čeština** · [Русский](README.ru.md)
 
-**Návrh laser game do haly pro každého, kdo si ji chce postavit.** Zatím je to jen na papíře.
+**Free projekt: laser game do haly i ven.** Zatím je to jen na papíře. Berte si z toho, co se vám
+hodí.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
 [![License: CERN-OHL-P v2](https://img.shields.io/badge/License-CERN--OHL--P%20v2-red.svg)](https://ohwr.org/cern_ohl_p_v2.txt)
@@ -24,7 +25,7 @@
 
 ## Co to je
 
-Hráči mají oblek a zbraň jako v dnešní laser game. Navíc hra ví, kam kdo dostal zásah a kde v hale
+Hráči mají oblek a zbraň jako v dnešní laser game. Navíc hra ví, kam kdo dostal zásah a kde
 zrovna je.
 
 - Zásah přenáší infračervené světlo. Na obleku je až 162 čidel, takže se rozezná hlava, hruď, záda,
@@ -33,7 +34,7 @@ zrovna je.
   10 cm, v mačkanici na půl metru.
 - [Venku](arena/README.cs.md#venku) visí stejné Anchory na stromech, každý s baterkou, a polohu dává
   GPS na helmě, pod volným nebem asi na metr.
-- Pravidla drží server. Zbraň ani oblek nic nerozhodují, jen hlásí, co se stalo. Jiná hra je jen
+- Pravidla má server. Zbraň ani oblek nic nerozhodují, jen hlásí, co se stalo. Jiná hra je jen
   jiné nastavení.
 - Ještě není rozhodnuté, jestli bude svítit zbraň a oblek ji uvidí, nebo naopak. Nakreslené je
   obojí.
@@ -105,7 +106,7 @@ zajímají. Na všechno jeden mail nebo jeden formulář. Návrh kvůli tomu nik
 | **[Výbušniny](explosives/README.cs.md)** | granát, nášlapná mina, mina s lankem a nálož s ručním odpalovačem; i výbuch je světlo a přepážka ho zastaví |
 | **[Vlajka](flag/README.cs.md)** | svítí barvou svého týmu, ví, kdo ji nese a jestli je doma |
 | **[Věž](tower/README.cs.md)** | hledá hráče radarem, otáčí se a střílí; kroužek kolem ní je na to, aby se dala sestřelit |
-| **[Aréna](arena/README.cs.md)** | 5 až 128 Anchorů na stropě, jejich switch a malý server |
+| **[Aréna](arena/README.cs.md)** | 5 až 128 Anchorů na stropě, jejich switch a malý server; venku bez kabelů |
 
 **Kolik stojí součástky** bez desek, krabiček a světla: celý oblek asi 3 850 Kč, zbraň 870, granát
 nebo mina 1 450, vlajka 890, věž 13 000 ([víc](PARTS.cs.md#kolik-to-stojí)).
@@ -114,6 +115,8 @@ nebo mina 1 450, vlajka 890, věž 13 000 ([víc](PARTS.cs.md#kolik-to-stojí)).
 
 Na stránkách je všechno, co systém umí. Stavět se to celé nemusí. Nejmenší oblek je hruď, záda a
 jedna ruka, zbytek se dá přidat kdykoli: helma, druhá ruka, nohy, granáty, miny, vlajky i věž.
+
+**Není to stavebnice.** Desky se teprve musí nakreslit a osadit, krabičky vyrobit a programy napsat.
 
 | co se postaví | co má hráč na sobě | co hra pozná |
 |---|---|---|
@@ -128,7 +131,7 @@ jedna ruka, zbytek se dá přidat kdykoli: helma, druhá ruka, nohy, granáty, m
   Anchorů visí na stropě.
 - **Každý oblek potřebuje čtyři věci:** hlavní jednotku, [opasek](suit/belt/README.cs.md) s
   baterkami, desku s UWB, která je v [helmě](suit/helmet/README.cs.md) nebo na rameni, a desku aspoň
-  jedné [ruky](suit/arm/README.cs.md), protože zbraň patří ruce.
+  jedné [ruky](suit/arm/README.cs.md), protože zbraň patří k ruce.
 
 ## Jak to funguje
 
@@ -157,7 +160,7 @@ Stránky jsou česky i anglicky.
 | [REGISTERS.md](REGISTERS.cs.md) | všechno, co se dá ve věci nastavit a co se z ní dá přečíst |
 | [POWER.md](POWER.cs.md) | baterky, jejich hlídač a nabíjení, všude stejné |
 | [PROGRAM.md](PROGRAM.cs.md) | jak se do každé jednotky dostane program |
-| [PARTS.md](PARTS.cs.md) | vybrané součástky, jejich listy a ceny |
+| [PARTS.md](PARTS.cs.md) | vybrané součástky, jejich datasheety a ceny |
 | [WHY.md](WHY.cs.md) | co jsme zahodili a proč |
 | [OTHERS.md](OTHERS.cs.md) | kdo postavil něco podobného a jak to dělá 35 jiných |
 | [IDEAS.md](IDEAS.cs.md) | co by se ještě dalo s tím, co už uvnitř je |

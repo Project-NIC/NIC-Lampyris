@@ -12,23 +12,23 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**2. Would you like a suit that you put together yourselves, from a vest up to the whole body, and the rest is only set?**
+**2. Would you like a suit that you put together yourselves, from a vest up to the whole body, with the rest only a matter of settings?**
 
 
 
-**3. From how far do you really shoot? We reckon with 1 to 20 metres.**
+**3. From how far away do you really shoot? We count on 1 to 20 metres.**
 
 
 
-**4. Should every gun hit differently, or is one the same as another?**
+**4. Should every gun hit differently, or are they all the same to you?**
 
 
 
-**5. What should a hit do: put you out for some seconds, take a life, or put you out till the end?**
+**5. What should a hit do: put you out for a few seconds, take a life, or put you out until the end?**
 
 
 
-**6. Which guns and which explosives would you really use? Those are built first.**
+**6. Which guns and explosives would you really use? Those will be built first.**
 
 
 
@@ -40,15 +40,15 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**9. What do you want to feel or hear when you shoot and when you are hit? So far the gun and the suit shake, and only the explosives beep.**
+**9. What do you want to feel or hear when you shoot and when you are hit? So far the gun and the suit vibrate, and only the explosives beep.**
 
 
 
-**10. What bothers you the most on the suit and the gun that you play with now: the weight, the heat, the cables, the size?**
+**10. What bothers you most about the suit and the gun you play with now: the weight, the heat, the cables, the size?**
 
 
 
-**11. How long does one game last, and how many of them are there in a day?**
+**11. How long does one game last, and how many games are there in a day?**
 
 
 
@@ -58,11 +58,11 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**13. How many people play at once at the most? Ours bears 56.**
+**13. How many people play at once at most? Ours can take 56.**
 
 
 
-**14. What lights your hall: fluorescent lamps, ultraviolet ones, and is there smoke or a strobe?**
+**14. What lights your hall, fluorescent or ultraviolet lamps, and is there smoke or a strobe?**
 
 
 
@@ -70,7 +70,7 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**16. Can cables be drawn along your ceiling, and where would a small server stand?**
+**16. Could cables be run along your ceiling, and where would a small server stand?**
 
 
 
@@ -82,15 +82,15 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**19. What breaks the most often? We want to avoid just that.**
+**19. What breaks most often? That is exactly what we want to avoid.**
 
 
 
-**20. What does your system do today, and should ours join it: the points, the screens, the booking, the entrance?**
+**20. What does your system do today, and should ours connect to it: points, screens, booking, entrance?**
 
 
 
-**21. What did your set cost, and what do the repairs cost a year?**
+**21. What did your set cost, and what do repairs cost you in a year?**
 
 
 
@@ -100,7 +100,7 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**23. Can a DW3000 listen first and send only when nobody else talks? Has yours done it?**
+**23. Can a DW3000 listen first and send only when nobody else is talking? Have you tried it?**
 
 
 
@@ -112,16 +112,16 @@ Write under any question that you care about and leave the others as they are.
 
 
 
-**26. Have you lit a matt plate from its edges? How evenly did 5 mm of acrylic shine, 12 cm across?**
+**26. Have you lit a matt sheet from its edges? How evenly did acrylic 5 mm thick and 12 cm wide shine?**
 
 
 
-**27. Have you read a TSDP34156, or a sensor like it, at 9 600 Bd? How much do its edges jump about?**
+**27. Have you read a TSDP34156, or a sensor like it, at 9 600 Bd? How much do its edges jitter?**
 
 
 
-**28. Do you know a shop with plastic lenses, 40 mm across with a focal length of 120, and 20 mm with 70?**
+**28. Do you know a shop with plastic lenses, 40 mm in diameter with a focal length of 120 mm, and 20 mm with 70 mm?**
 
 
 
-**29. Have you found a mistake on these pages? On which page, and what should stand there?**
+**29. Have you found a mistake on these pages? On which page, and what should it say?**
